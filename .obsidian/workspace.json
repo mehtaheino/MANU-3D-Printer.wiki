@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MANU E1, Extrusion Based FFF 3D Printer.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MANU E1, Extrusion Based FFF 3D Printer.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "MANU E1, Extrusion Based FFF 3D Printer.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "MANU E1, Extrusion Based FFF 3D Printer.md"
+                "file": "Home.md"
               }
             }
           }
@@ -147,6 +147,9 @@
   },
   "active": "0d69b841d1c44010",
   "lastOpenFiles": [
+    "MANU-E1,-FFF-3D-Printer.md",
+    "Home.md",
+    "MANU E1, Extrusion Based FFF 3D Printer.md",
     "Assets - Images and PDF/Artboard 1.svg",
     "Assets - Images and PDF/Opening the cardboard box.svg",
     "Assets - Images and PDF/Lift out the printer.svg",
@@ -157,7 +160,6 @@
     "Assets - Images and PDF/Isntall simplify3d.png",
     "Assets - Images and PDF/Choose the profile.png",
     "Assets - Images and PDF/Profile setting.png",
-    "Assets - Images and PDF/Save g-code.png",
     "Assets - Images and PDF"
   ]
 }
