@@ -6,3 +6,7 @@ Place the package on the floor and cut open the tape on top.
 
 The package contains on top all the accessories, and below them, the printer.
 
+![[MHI3D_8.svg]]![[MHI3D_10.svg]]
+
+
+
