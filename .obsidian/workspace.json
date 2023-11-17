@@ -13,13 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer.md",
+                "file": "Home.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "5fc28858eb0be469",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -85,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer.md"
+                "file": "Home.md"
               }
             }
           }
@@ -145,8 +158,9 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "0d69b841d1c44010",
+  "active": "5fc28858eb0be469",
   "lastOpenFiles": [
+    "Untitled.md",
     "Home.md",
     "MANU-E1,-FFF-3D-Printer.md",
     "MANU E1, Extrusion Based FFF 3D Printer.md",
