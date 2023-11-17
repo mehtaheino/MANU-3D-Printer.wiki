@@ -18,21 +18,8 @@
                 "source": false
               }
             }
-          },
-          {
-            "id": "5fc28858eb0be469",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Introduction.md",
-                "mode": "source",
-                "source": false
-              }
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -158,10 +145,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "5fc28858eb0be469",
+  "active": "0d69b841d1c44010",
   "lastOpenFiles": [
-    "Untitled.md",
     "Introduction.md",
+    "Untitled.md",
     "MANU-E1,-FFF-3D-Printer.md",
     "MANU E1, Extrusion Based FFF 3D Printer.md",
     "Assets - Images and PDF/Artboard 1.svg",
