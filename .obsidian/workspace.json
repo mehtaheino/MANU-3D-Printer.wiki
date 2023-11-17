@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "MANU-E1,-FFF-3D-Printer.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "MANU-E1,-FFF-3D-Printer.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "MANU-E1,-FFF-3D-Printer.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "MANU-E1,-FFF-3D-Printer.md"
               }
             }
           }
@@ -147,8 +147,8 @@
   },
   "active": "0d69b841d1c44010",
   "lastOpenFiles": [
-    "MANU-E1,-FFF-3D-Printer.md",
     "Home.md",
+    "MANU-E1,-FFF-3D-Printer.md",
     "MANU E1, Extrusion Based FFF 3D Printer.md",
     "Assets - Images and PDF/Artboard 1.svg",
     "Assets - Images and PDF/Opening the cardboard box.svg",
