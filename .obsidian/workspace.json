@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Introduction.md",
+                "file": "MANU-E1,-FFF-3D-Printer.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Introduction.md",
+                "file": "MANU-E1,-FFF-3D-Printer.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Introduction.md",
+                "file": "MANU-E1,-FFF-3D-Printer.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Introduction.md"
+                "file": "MANU-E1,-FFF-3D-Printer.md"
               }
             }
           }
@@ -147,20 +147,21 @@
   },
   "active": "0d69b841d1c44010",
   "lastOpenFiles": [
+    "Pictures for MANU Easy 3D Printer/MHI3D_7.svg",
     "Introduction.md",
+    "Pictures for MANU Easy 3D Printer/MHI3D_9.svg",
+    "Pictures for MANU Easy 3D Printer/MHI3D_8.svg",
+    "Pictures for MANU Easy 3D Printer/MHI3D_6.svg",
+    "Pictures for MANU Easy 3D Printer/MHI3D_5.svg",
+    "Pictures for MANU Easy 3D Printer/MHI3D_4.svg",
+    "Pictures for MANU Easy 3D Printer/MHI3D_3.jpg",
+    "Pictures for MANU Easy 3D Printer/MHI3D_2.svg",
+    "Pictures for MANU Easy 3D Printer/MHI3D_2.jpg",
+    "Pictures for MANU Easy 3D Printer/MHI3D_14.svg",
+    "Pictures for MANU Easy 3D Printer",
     "Untitled.md",
     "MANU-E1,-FFF-3D-Printer.md",
     "MANU E1, Extrusion Based FFF 3D Printer.md",
-    "Assets - Images and PDF/Artboard 1.svg",
-    "Assets - Images and PDF/Opening the cardboard box.svg",
-    "Assets - Images and PDF/Lift out the printer.svg",
-    "Assets - Images and PDF/Next steps.svg",
-    "Assets - Images and PDF/Opening the first layer of the box.svg",
-    "Assets - Images and PDF/How to connect.svg",
-    "Assets - Images and PDF/Isntall simplify3d.svg",
-    "Assets - Images and PDF/Isntall simplify3d.png",
-    "Assets - Images and PDF/Choose the profile.png",
-    "Assets - Images and PDF/Profile setting.png",
     "Assets - Images and PDF"
   ]
 }
