@@ -88,3 +88,64 @@ Now the printer is powered up and we are ready to use the touchscreen to setup W
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00004.jpg)
 
 # Step 2. How to connect to Wifi?
+
+## Info
+
+MANU Easy 3D Printer 1.0 comes ready assembled and factory calibrated with Duet 2 Wifi Electronics board, To be able to connect you need any PC, Mac or Linux computer with a web browser and a wifi network. All communication is done inside Local Area Network. There is no connection to the wide area network (internet) so it is safe to use. The printer works with .gcode files that are created with slicing software (Simplify3D) and sent to the printer via Wi-Fi connection.
+
+(Picture 1)
+
+For this tutorial, we need to use the printer display and computer which is connected to the wifi.
+
+## Connecting the printer to Wi-Fi
+
+Connect the printer to Wi-Fi network by pressing the Console-button on display You will need to check your Wi-Fi name (SSID) and password. The display’s right top corner (button 2) will show the On-Screen-Keyboard. From the opened screen you can click Shift-button to display more characters.
+
+(Picture 2)
+
+## Configuring the Wi-Fi
+
+First type in M552 S0 and press ↵. Note: First time use only, required if the printer is already connected or is giving network error. Next, type in the Wi-Fi network name and password as follows: M587 S”Wi-Fi network name” P”Wi-Fi password” and press ↵. If, for example, your Wi-Fi network name is XYZ and password is 12345, type in: M587 S”XYZ” P”12345” and press ↵. Finally type in and send M552 S1 and press ↵. Wait for a moment while it connects to the network. The printer will then display its IP-address in the console. If there was mistake while typing the network name, you can delete all the saved Wi-Fi networks with M588 S”*” and pressing ↵ and starting from beginning again (note, it has to be sent when wifi is idle, M552 S0).
+
+(Picture 2)
+
+## Connecting first time
+
+First check that printer is connected successfully and note down the IP address given in the display. Make sure that the wifi name is correct and computer is connected to the same network
+
+(Picture 3,4 Network selected in Windows 10)
+
+## Connecting first time
+
+The printer comes with wifi disabled (Wifi OFF) and without any known networks. Check the IP address from screen and connect in the same wifi. Go to System tab->
+
+(Picture 5 Note: The web server is running inside the printer and is only connecting to the local area network. The connections is normal HTTP and does not have HTTPS enabled. Therefore it may show not secure in browsers like Chrome (in picture))
+
+## Open Config.g
+
+Browse and click other file named Config.g
+
+(Picture 6)
+
+## Find the row M552
+
+There is row M552 in the beginning of the config.g document. Change the row to
+● M552 S1 to have wifi enabled by default (Most Recommended).
+● M552 S0 to have wifi disabled by default Slide
+
+(Picture 7)
+
+## Wi-Fi troubleshooting
+
+Note about 2.4 GHz networking:
+● In most cases Wi-Fi routers automatically handle all devices
+● But in some cases, wifi router may have two separate network names (SSID). In that case make sure to connect to the option without “_5G” in the name because the printer has 2.4 GHz Wi-Fi module and cannot connect to a 5 GHz Wi-Fi network.
+● Usually the router doesn't need any configurations after this and devices in 2.4 GHz and 5 GHz can communicate automatically in local area network. Note about the M587 S”XYZ” P”12345” command.
+● Remember check and use capital letters if any in the SSID name
+● Maximum password length: Maximum command lenght is 42 characters in the current display on-screen-keyboard version. If you have very long SSID name or password name, it may be necessary to shorten them.
+● Wi-Fi network without password, use for example P”12345678” instead for the password.
+
+# Simplify3D
+
+
+
