@@ -456,3 +456,51 @@ Glass Fiber PP (GFPP)
 
 Nylon
 - Adura Nylon Four dots
+
+# Step 6. Slicing best practices / Generating Gcode
+
+## First make sure you have the right profile for your material.
+
+This tutorial goes through main points to achieve successful prints quickly and easily. It's best practice to evaluate the 3D model for the following features and enable slicer settings as follows when necessary.
+
+## Infill
+
+Infill of object impacts the length of printing time and the strength of material. Higher infill percentage increases part strength, while lower infill percentage decreases printing time. You can adjust infill percentage using the slider. It's crucial to note how infill affects print time.
+
+## Part orientation
+
+Printing time is affected by several factors:
+1. Orientation of object. For example, rotating the object can drastically reduce printing time.
+2. Removing unnecessary support.
+3. Infill percentage.
+Decreasing infill percentage in large parts significantly reduces printing time.
+
+## Support type
+
+Supports are created to support parts with large overhangs. There are two types of support:
+1. Support type: From Build plate only
+Support is created only from the bed to the supported area.
+2. Support type: Normal
+Support is created both from the bed plate and from the part itself to the supported area.
+Supports may leave marks on the part after removal. Minimizing supported areas is ideal. Changing object orientation can sometimes eliminate the need for support. The software allows manual generation and removal of supports.
+
+## Supports - Sharp corners facing the print bed
+
+Ensure the part is oriented so there is a stable point to start printing, typically the largest flat surface area of the 3D model. If no flat spots are available, adjusting the model or dropping it inside the plate can create a stable starting point. Starting a print from a sharp corner can cause slicing software recognition issues. Adjusting z offset may resolve this.
+
+## Raft
+
+Using a raft on parts aids in easy part removal from the bed. The crucial aspect of the raft is the separation distance from the part. Modifying this distance affects part adherence to the raft.
+
+## Thin walls and complex parts
+
+Inspect thin wall models in the preview to identify potential gaps. Adjusting perimeters amount may resolve gaps between walls.
+
+## Seam-line
+
+Retraction at start and end points creates a seam line. Placing these points strategically on the object can minimize visual impact. Printing one object at a time reduces the number of retractions, resulting in a less visible seam-line.
+
+## Key points
+
+- Save settings changes as a new profile instead of updating default settings.
+- Re-import the original .fff profiles if there are mistakes in settings.
