@@ -211,3 +211,163 @@ Check carefully that you have the right profile. Choosing the wrong profile can 
 ーPress OK to continue.
 
 _If you need to customize any settings, click “Show Advanced”. Some usual modifications are for example Support type: Everywhere or Build platform only. Perimeters (walls) count can be increased to have more strength. See advanced tutorial for more info._
+
+(Picture 14)
+
+## Profile setting
+
+ーEnable support if your model has overhang more than 50 degree.
+ーSet the infill percentage if needed.
+ーPress OK to continue.
+
+_If you need to customize any settings, click “Show Advanced”. Some usual modifications are for example Support type: Everywhere or Build platform only.
+Perimeters (walls) count can be increased to have more strength. See advanced tutorial for more info._
+
+(Picture 15,16)
+
+## Save g-code
+
+ーCheck your model on preview
+> You can check your model by layer to layer.
+> Slide the layers bar on bottom to view individual layers and to troubleshoot if there is any problems.
+ーChoose Toolpaths to Disk.
+ーSave the created g-code
+ーThe g-code file is later sent to the printer.
+
+(Picture 17)
+
+## How 3D Printing Works?
+
+1. Create 3D Model
+3D Model can be created using CAD software like Autodesk Fusion 360, Solidworks and others. Printer uses stl file format. Or, ready 3D Models can be also downloaded from thingiverse.com, grabcad.com for free.
+
+2. Slicing 3D Model
+After importing STL file (3D Model) to the slicing software, it is prepared (gcode, movement commands) to use in the 3D Printer.
+
+3. 3D Printing
+Browse the gcode file (prepared file from slicing software) and click to print.
+
+4. 3D Model ready to use
+When printing is ready, remove the part from the machine.
+Post-processing may be required depending on geometry (supports).
+
+## About the slicing process
+
+Additive manufacturing, or 3D printing as itʼs often called, is a manufacturing process that has been developing steadily since 1984. Invented by Charles (Chuck) Hull in 1983, the process allows three-dimensional objects to be printed from digital data. 3D printing (or additive manufacturing) is a process of making three dimensional solid objects from a digital file. The creation of a 3D printed object is achieved using additive processes. In an additive
+process an object is created by laying down successive 2D layers of materials, layer by layer until the object is created. Each of these layers can be seen as a thinly sliced horizontal cross-section of the eventual object. 3D printing is a bit like making a loaf of bread in reverse. ʻImagine baking each individual slices of bread and then gluing them together into a whole loaf (as opposed to making a whole loaf and then slicing it, like a baker does). 3D printing is the process of creating an object, from thousands of tiny slices; slice by slice.
+
+## About Creating STL files
+
+一You can export 3D Models in .STL file format in almost any 3D Modeling software like Solidworks.
+一Its important to check the stl export file properties, such as angular tolerances and deviation (we recommend 0.05mm deviation and 3 degrees or less for high quality parts.)
+一Another option is to download ready stl file directly from free websites such as thingiverse.com, grabcad.com, myminifactory.com
+
+(Pciture 18)
+
+# Step 4. First print on MANU Easy
+
+## Info
+
+Requirements are:
+1. Filament spool 1.75mm diameter (PLA filament comes with the printer)
+2. Build plate which is suitable for the material (Acrylic build plate comes with the printer)
+2.1. Different materials need different types of build plate.
+2.2. Acrylic build plate works for PLA (most common printing material).
+3. Slicing software ready to make gcode files from STL 3D models (Simplify3D – Recommended)
+4. Correct material profile for the slicing software (.fff file for Simplify3D; .fff contains settings for the printers & printing materials)
+5. Wi-Fi setup ready to send or upload gcode files to 3D printer
+
+(Picture 19)
+
+## Inserting the build plate
+
+Manu Easy 3D Printer has a self calibrating build platform.
+Prints are done on plastic plates and it is very important to use correct plate that supports the filament.
+For PLA print, use the Acrylic buildplate (supplied with the printer)
+The machine may crash if print is started without buildplate so always remember to insert it first.
+Make sure to check that the plate is sufficiently clean and doesn't have any protective film or leftover prints on it (the supplied plates are fully ready to use out of box).
+
+(Picture 20)
+
+## Prepare filament spool
+
+Check the filament wire end.
+If it is deformed, make sure to cut the deformed part at the end for easier loading process. (sidecutters are included with the machine).
+It is highly recommended to clean the end of nozzle before loading but it should be fine as long as it moves in the teflon tube without a lot force while inserting.
+
+(Picture 21)
+
+## Loading the spool
+
+First make sure filament spool is seated properly as shown in picture. 
+Make sure it is not tangled to twisted.
+Make sure the spool is unwinding towards the back to ensure it works properly.
+The filament has to be pushed inside the teflon tube until it reaches the end of tube.
+There is currently two ways to load filament.
+● Run the extruder motor from display
+● Manual insertion
+
+(Picture 22)
+
+## Preheat the machine
+
+Currently the nozzle has to be preheated before inserting filament.
+There is a shortcut [1] at the printer display to heat up the nozzle to 200 degrees.
+
+_Make sure not to touch the nozzle while it's hot!_
+
+(Picture 23)
+
+## Insert the filament (display)
+
+After the nozzle has preheated:
+● [1] Run the extruder motor from display
+● [2] Push the filament by hand just a little bit so that the motor is able to catch it (you will feel that now it is being pulled slowly in)
+● [2] You have to repeat the Extrude 10mm button click 3-4 times until there is filament coming out of the nozzle (inspect inside machine).
+Make sure the extruded filament color matches the spool color. Now the nozzle is filled with the new material and is ready to print.
+
+_Note: Carefully pull the filament string from inside machine after loading. Do not touch the hot nozzle! Use a soft brass brush to clean nozzle if dirty (comes with the printer)._
+
+(Picture 24, 25, 26)
+
+## Insert the filament (Manually)
+
+This method is usefully for quick filament changes.
+After the nozzle is preheated, it is possible to move filament manually.
+For this we need to manually operate the toolhead (arm) and then push the wire in or pull it out.
+
+_By turning the lever [1], we can release the filament. This allows to manually push filament in or out. [2]_
+
+(Picture 27,28)
+
+## Starting the first print
+
+Now after filament is loaded and printing bed is inserted we can send our first gcode.
+[1] Just click upload and start and navigate to the print file and send it.
+[2] There is also ready sample prints in the printer that can be started with the web user interface. Just browse to jobs tab and there should be ready samples folder.
+
+(Picture 29)
+
+## Inspecting first layer and proper starting
+
+It is recommended to check that the first layers starts well without problems.
+The printer cleans nozzle in corner of plate before starting [1]
+The first layer should look somewhat similar to the image on right [2]. 
+If there is no material coming out, then recheck the loading process.
+
+_If you are still experiencing problems, feel free to contact support@mehtaheino.com_
+
+(Picture 30)
+
+## Removing the part.
+
+To remove the part is important to:
+1. Not to bend the plate too much.
+2. Be careful not to hurt yourself while removing.
+The part is printed on a raft layer which helps removing a lot and works with almost any printing filament.
+After print is ready, bend the plate carefully and check if the part already pops out. If not, you may need to use the supplied spatula tools to peel in between the first layer and the plate.
+After it is removed, make sure to remove any pieces of plastic from the plate. Reinsert the plate and its ready to print again.
+
+(Picture 31)
+
+# Step 5. Material selection guide
