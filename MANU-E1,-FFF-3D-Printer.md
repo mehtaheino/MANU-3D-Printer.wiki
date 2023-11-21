@@ -147,5 +147,67 @@ Note about 2.4 GHz networking:
 
 # Simplify3D
 
+## Install Simplify3D
 
+ーAfter login, Download latest software Version from here.
+ーInstall simplify3D software
+ーOpen the software.
 
+(Picture 8,9)
+
+## Download Material Printing Profiles (.fff files)
+
+Make sure to download the latest version of profiles from (https://wiki.mehtaheino.com/manu-easy-1-0)
+
+Download profile for the material that you are going to print.
+
+The Manu Easy 3D Printer supports currently Cura and Simplify3D Software.
+
+Select the folder for Simplify3D and download the .fff profiles the correct material.
+
+Make sure to use the correct profile for the filament that is used.
+
+(Picture 10)
+
+## Import Material slicing profile (FFF)
+
+ーClick on “Import FFF profile”.
+ーChoose downloaded profile and import the profile.
+
+IMPORTANT:
+Make sure to use correct slicing profile. Wrong profile may cause the printer to crash and potentially break your 3D print / printer.
+
+(Picture 11)
+
+## Import your STL file
+
+一Press the Import button to import your STL file.
+一Locate your file and open it.
+一The model will appear on the main page of simplify3d.
+
+(Picture 12)
+
+## Choose the profile
+
+- Edit process 1
+
+- > Add one process if there are none.
+- > Simplify3D processes can be used to change settings while printing. (See advanced tutorial)
+
+- Select Profile
+
+- > Choose the profile for the material you are printing.
+- > If you do changes like disable/enable supports then click “Update Profile” to save the changes.
+
+IMPORTANT:
+Check carefully that you have the right profile. Choosing the wrong profile can cause a damage on your print or printer!
+
+(Picture 13)
+
+## Profile setting
+
+ーEnable support if your model has overhang more than 50 degree.
+ーSet the infill percentage if needed.
+ーPress OK to continue.
+
+_If you need to customize any settings, click “Show Advanced”. Some usual modifications are for example Support type: Everywhere or Build platform only. Perimeters (walls) count can be increased to have more strength. See advanced tutorial for more info._
