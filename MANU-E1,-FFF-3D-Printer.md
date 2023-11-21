@@ -145,7 +145,7 @@ Note about 2.4 GHz networking:
 ● Maximum password length: Maximum command lenght is 42 characters in the current display on-screen-keyboard version. If you have very long SSID name or password name, it may be necessary to shorten them.
 ● Wi-Fi network without password, use for example P”12345678” instead for the password.
 
-# Simplify3D
+Step3. # Simplify3D
 
 ## Install Simplify3D
 
