@@ -504,3 +504,45 @@ Retraction at start and end points creates a seam line. Placing these points str
 
 - Save settings changes as a new profile instead of updating default settings.
 - Re-import the original .fff profiles if there are mistakes in settings.
+
+# Step 7. Extruder advanced guide
+
+## Know your printer - Extruder
+
+This is a more technical tutorial and may require some knowledge about servicing 3D-Printers or other machines or devices like computers. The extruder tool of Manu Easy 3D printer is high precision CNC machined and has a full aluminum frame that is safe to use and easy to service and maintain. There are two sensors you have to watch out for while doing any service:
+1. BLTouch sensor.
+2. Hotend thermistor wire.
+Handle them with care to avoid accidental damage. They may break if mishandled. Avoid pulling connectors from wires; always pull by holding the connector frame.
+
+## Extruder Maintenance: Cleaning the nozzle
+
+## Extruder Maintenance: Removing fan cover
+
+To perform any service on the extruder, you have to remove the fan and the fan cover first. Service is recommended if any feeder problems occur (filament grinding) or every 6 months.
+
+## Extruder Maintenance: Gear cleaning
+
+There are no easily wearing parts in the extruder. Common services include:
+1. Cleaning the gear of any dust or particles at least every 6 months or if any feeding errors occur.
+2. In case of feeder errors, filament grinding may occur.
+
+## Hot-End service
+
+The Hot-End Packages are factory calibrated and assembled, eliminating the need for calibrations on the printer side. It is not recommended for users to open smaller components (like the tube or small nozzle) without special tools while the nozzle is hot. All hot-end packages are factory calibrated by Mehta Heino Industries.
+
+## Extruder Maintenance: Changing the Hot-End package
+
+## Extruder Maintenance: Changing the Hot-End package
+
+## After changing the Hot-End: Changing beta value of heater
+
+Beta value of heater will be provided with the heater. Access the UI from the computer, check the IP address from the screen, and connect in the same WiFi. Go to “System” tab -> Open Config.g -> Find the row “M906”. Locate the line M308 S1 P"e0temp" Y"thermistor" T100000 B**** C1.09016e-7 and change the B**** to the provided value.
+
+## After changing the Hot-End: sensor calibration
+
+Software requirement is to run PID calibration after changing the Hot-End. Open the console and send the command “M303 H1 S220”. Ensure the machine is at room temperature or maximum 40°C. The fan should be connected. The calibration is automatic and takes approximately 2 minutes. After it is ready, send command M500 to save the setting into the printer.
+
+## Extruder features notes
+
+## Manually removing filament from hotend
+
