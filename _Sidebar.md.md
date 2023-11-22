@@ -1,1 +1,1 @@
-markdown-toc -i _Sidebar.md
+markdown-toc -i README.md
