@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and Getting the Printer Ready.md",
+                "file": "Unboxing-and-getting-the-printer-ready.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and Getting the Printer Ready.md",
+                "file": "Unboxing-and-getting-the-printer-ready.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and Getting the Printer Ready.md",
+                "file": "Unboxing-and-getting-the-printer-ready.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and Getting the Printer Ready.md"
+                "file": "Unboxing-and-getting-the-printer-ready.md"
               }
             }
           }
@@ -147,5 +147,8 @@
     }
   },
   "active": "fab6ccfddbed24ca",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "MANU-E1,-FFF-3D-Printer/Unboxing and Getting the Printer Ready.md",
+    "Unboxing-and-getting-the-printer-ready.md"
+  ]
 }
