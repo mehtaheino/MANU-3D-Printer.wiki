@@ -61,7 +61,7 @@ For this tutorial, you'll use the printer display and a computer connected to Wi
 * The router usually doesn't need further configurations, and devices in both GHz ranges can communicate automatically.
 * When using the M587 S"XYZ" P"12345" command, check and use capital letters in the SSID name.
 * Maximum password length is 42 characters; if needed, shorten long SSID or password names.
-* For Wi-Fi networks without a password, use, for example, P"12345678".
+* **For Wi-Fi networks without a password, use, for example, P"12345678".**
 
 **Note:**
 - The web server runs inside the printer and connects only to the local area network. It uses normal HTTP and does not have HTTPS enabled, which may show as "not secure" in browsers like Chrome.
