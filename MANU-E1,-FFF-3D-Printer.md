@@ -6,7 +6,7 @@ Place the package on the floor and cut open the tape on top.
 
 The package contains on top all the accessories, and below them, the printer.
 
-[![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00005.jpg)](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/0e72329aa629389b13c7588b254d58ca731b2a84/Assets%20-%20Images%20and%20PDF/MHE3DP1Opening%20the%20cardboard%20box.jpg)
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/0e72329aa629389b13c7588b254d58ca731b2a84/Assets%20-%20Images%20and%20PDF/MHE3DP1Accessories.png)
 
 ## Included Accessories:
 
