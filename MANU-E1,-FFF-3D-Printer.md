@@ -32,7 +32,7 @@ The package contains on top all the accessories, and below them, the printer.
 12. Top plate: Recommended for maintaining machine warmth and stability during printing
 + Two spools of PLA filament (1.75mm diameter)
 
-https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/0e72329aa629389b13c7588b254d58ca731b2a84/Assets%20-%20Images%20and%20PDF/MHE3DP1Accessories.png
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/0e72329aa629389b13c7588b254d58ca731b2a84/Assets%20-%20Images%20and%20PDF/MHE3DP1Accessories.png)
 
 ## Opening the first layer of the box
 
