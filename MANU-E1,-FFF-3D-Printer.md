@@ -52,13 +52,13 @@ Note about packaging: Save the product packaging and protection foams in case of
 
 ## Install the top cover and the bowden tube.
 
-Place the top cover [1.] on the top of the printer. It helps to stabilize the print temperature and improves print quality. Install bowden tube into hole the quick connector at side of printer [2.] and on the extruder arm inside the printer [3.].
+Place the top cover [1.] on the top of the printer. It helps to stabilize the print temperature and improves print quality. Install the Bowden tube into the quick connector hole on the side of the printer [2.] and on the extruder arm inside the printer [3.].
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00006.jpg)
 
 ## Install the filament spool
 
-Thread the spool holder[1.] by hand into hole [2.] with a medium tight force. Place a filament spool [3.] on the filament holder so that filament [4.] can make its way safely from the spool to the inlet. Make sure the rotation side is as pictured because it is very important that the spool unwinds freely without twisting. Push filament in the tube as far as it goes freely.
+Thread the spool holder [1.] manually into hole [2.] with moderate force. Position a filament spool [3.] on the holder ensuring that the filament [4.] can smoothly feed from the spool to the inlet. Ensure the spool's rotation matches the pictured side as it's crucial for the filament to unwind freely without tangling. Gently push the filament into the tube until it moves freely as far as it can go.
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00002.jpg)
 
@@ -74,39 +74,45 @@ Now the printer is powered up and we are ready to use the touchscreen to setup W
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00004.jpg)
 
-# Step 2. How to connect to Wifi?
+# Step 2: Connecting to Wi-Fi
 
 ## Info
 
-MANU Easy 3D Printer 1.0 comes ready assembled and factory calibrated with Duet 2 Wifi Electronics board, To be able to connect you need any PC, Mac or Linux computer with a web browser and a wifi network. All communication is done inside Local Area Network. There is no connection to the wide area network (internet) so it is safe to use. The printer works with .gcode files that are created with slicing software (Simplify3D) and sent to the printer via Wi-Fi connection.
+The MANU Easy 3D Printer 1.0 arrives fully assembled and factory calibrated, equipped with the Duet 2 Wifi Electronics board. To connect, you'll need any PC, Mac, or Linux computer with a web browser and access to a Wi-Fi network. All communication occurs within the Local Area Network (LAN), ensuring safety as there's no connection to the wide area network (internet).
 
-(Picture 1)
+This printer operates using .gcode files generated through slicing software (like Simplify3D) and sends these files to the printer via a Wi-Fi connection.
 
 For this tutorial, we need to use the printer display and computer which is connected to the wifi.
 
 ## Connecting the printer to Wi-Fi
 
-Connect the printer to Wi-Fi network by pressing the Console-button on display You will need to check your Wi-Fi name (SSID) and password. The display’s right top corner (button 2) will show the On-Screen-Keyboard. From the opened screen you can click Shift-button to display more characters.
+To connect the printer to your Wi-Fi network, follow these steps:
 
-(Picture 2)
+1. Press the Console button on the display.
+2. Check your Wi-Fi name (SSID) and password.
+3. Access the On-Screen Keyboard by tapping the top right corner of the display (button 2).
+4. Use the Shift button on the opened keyboard screen to display additional characters if needed.
 
 ## Configuring the Wi-Fi
 
-First type in M552 S0 and press ↵. Note: First time use only, required if the printer is already connected or is giving network error. Next, type in the Wi-Fi network name and password as follows: M587 S”Wi-Fi network name” P”Wi-Fi password” and press ↵. If, for example, your Wi-Fi network name is XYZ and password is 12345, type in: M587 S”XYZ” P”12345” and press ↵. Finally type in and send M552 S1 and press ↵. Wait for a moment while it connects to the network. The printer will then display its IP-address in the console. If there was mistake while typing the network name, you can delete all the saved Wi-Fi networks with M588 S”*” and pressing ↵ and starting from beginning again (note, it has to be sent when wifi is idle, M552 S0).
+1. Type in M552 S0 and press ↵. Note: For first-time use only, necessary if the printer is already connected or showing network errors.
+2. Enter the Wi-Fi network name and password using the following format: M587 S"Wi-Fi network name" P"Wi-Fi password" and press ↵. For instance, if your Wi-Fi network name is XYZ and the password is 12345, type: M587 S"XYZ" P"12345" and press ↵.
+3. Finally, type and send M552 S1 and press ↵. Wait for a moment as the printer connects to the network. The printer's IP address will then display in the console.
+4. If there's an error in typing the network name, you can delete all saved Wi-Fi networks with M588 S"*" by pressing ↵ and start the process again (note: send it when the Wi-Fi is idle, M552 S0).
 
-(Picture 2)
+## Connecting for the First Time
 
-## Connecting first time
-
-First check that printer is connected successfully and note down the IP address given in the display. Make sure that the wifi name is correct and computer is connected to the same network
+1. Confirm that the printer is successfully connected and take note of the IP address displayed.
+2. Ensure that the Wi-Fi name is correct and that your computer is connected to the same network.
 
 (Picture 3,4 Network selected in Windows 10)
 
-## Connecting first time
+## Connecting for the First Time
 
-The printer comes with wifi disabled (Wifi OFF) and without any known networks. Check the IP address from screen and connect in the same wifi. Go to System tab->
-
-(Picture 5 Note: The web server is running inside the printer and is only connecting to the local area network. The connections is normal HTTP and does not have HTTPS enabled. Therefore it may show not secure in browsers like Chrome (in picture))
+1. Ensure the printer's Wi-Fi is disabled (Wifi OFF) and no networks are configured.
+2. Check the IP address displayed on the screen and connect your computer to the same Wi-Fi network.
+3. Navigate to the System tab.
+   - (Picture 5 Note: The web server operates within the printer and connects solely to the local area network. It uses normal HTTP and may display as "not secure" in browsers like Chrome (as shown in the picture)).
 
 ## Open Config.g
 
