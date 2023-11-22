@@ -34,3 +34,10 @@ Inside the box, you'll find a set of handy accessories to enhance your 3D printi
 13. **Two Spools of PLA Filament (Diameter 1.75mm):** Everything you need to start your printing journey.
 
 These accessories are designed to make your 3D printing setup seamless and efficient.
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00009.jpg)
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00008.jpg)
+
+
+***
