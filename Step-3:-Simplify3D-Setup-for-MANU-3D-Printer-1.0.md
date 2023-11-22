@@ -1,5 +1,3 @@
-# Step 3: Simplify3D Setup for MANU Easy 3D Printer 1.0
-
 ## Installing Simplify3D
 
 Follow these steps to set up Simplify3D for your MANU Easy 3D Printer 1.0:
