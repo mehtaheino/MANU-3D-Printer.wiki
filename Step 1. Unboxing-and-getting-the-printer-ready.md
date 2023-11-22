@@ -1,5 +1,7 @@
-# Setting Up Your 3D Printer: Unboxing and Preparing
+# Unboxing and Setting Up Your Printer
 
-When you get your package, it's important to open it correctly. Look for shipping labels and a warning sticker on the box. Put the package on the floor and cut the tape on top. On the top layer, you'll find all the accessories, and underneath them is the printer.
-
-Let's get started!
+Carefully open the shipping box.
+Set the box on the floor.
+Cut open the tape on top of the box.
+Remove the accessories from the top of the box.
+Lift the printer out of the box.
