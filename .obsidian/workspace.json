@@ -86,8 +86,8 @@
               "type": "backlink",
               "state": {
                 "file": "MANU-E1,-FFF-3D-Printer.md",
-                "collapseAll": false,
-                "extraContext": false,
+                "collapseAll": true,
+                "extraContext": true,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
