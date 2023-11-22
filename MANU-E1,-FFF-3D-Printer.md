@@ -83,6 +83,8 @@ This printer operates using .gcode files generated through slicing software (lik
 
 For this tutorial, we need to use the printer display and computer which is connected to the wifi.
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/6901362cb25f9a370515b911f04842909a738943/Assets%20-%20Images%20and%20PDF/OHMHE3DP1Info.png)
+
 ## Connecting the printer to Wi-Fi
 
 To connect the printer to your Wi-Fi network, follow these steps:
@@ -92,12 +94,16 @@ To connect the printer to your Wi-Fi network, follow these steps:
 3. Access the On-Screen Keyboard by tapping the top right corner of the display (button 2).
 4. Use the Shift button on the opened keyboard screen to display additional characters if needed.
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/6901362cb25f9a370515b911f04842909a738943/Assets%20-%20Images%20and%20PDF/OHMHE3DP1Connecting%20the%20printer%20to%20Wi-Fi.png)
+
 ## Configuring the Wi-Fi
 
 1. Type in M552 S0 and press ↵. Note: For first-time use only, necessary if the printer is already connected or showing network errors.
 2. Enter the Wi-Fi network name and password using the following format: M587 S"Wi-Fi network name" P"Wi-Fi password" and press ↵. For instance, if your Wi-Fi network name is XYZ and the password is 12345, type: M587 S"XYZ" P"12345" and press ↵.
 3. Finally, type and send M552 S1 and press ↵. Wait for a moment as the printer connects to the network. The printer's IP address will then display in the console.
 4. If there's an error in typing the network name, you can delete all saved Wi-Fi networks with M588 S"*" by pressing ↵ and start the process again (note: send it when the Wi-Fi is idle, M552 S0).
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/6901362cb25f9a370515b911f04842909a738943/Assets%20-%20Images%20and%20PDF/OHMHE3DP1Configuring%20the%20Wi-Fi.png)
 
 ## Connecting for the First Time
 
@@ -106,12 +112,16 @@ To connect the printer to your Wi-Fi network, follow these steps:
 
 (Picture 3,4 Network selected in Windows 10)
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/6901362cb25f9a370515b911f04842909a738943/Assets%20-%20Images%20and%20PDF/OHMHE3DP1Connecting%20first%20time.png)
+
 ## Connecting for the First Time
 
 1. Ensure the printer's Wi-Fi is disabled (Wifi OFF) and no networks are configured.
 2. Check the IP address displayed on the screen and connect your computer to the same Wi-Fi network.
 3. Navigate to the System tab.
    - (Picture 5 Note: The web server operates within the printer and connects solely to the local area network. It uses normal HTTP and may display as "not secure" in browsers like Chrome (as shown in the picture)).
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/6901362cb25f9a370515b911f04842909a738943/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Connecting%20first%20time.png)
 
 ## Open Config.g
 
