@@ -41,3 +41,57 @@ These accessories are designed to make your 3D printing setup seamless and effic
 
 
 ***
+## Unveiling Your 3D Printer: A Step-by-Step Guide
+
+### Step 1: Opening the Box
+
+1. **Collect the Accessories:**
+   Gather all the included accessories listed in the manual.
+
+2. **Lift Out the Top Cover Foam:**
+   Carefully remove the top cover foam to reveal the contents inside.
+
+   ![Top Cover Foam](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00001.jpg)
+
+### Step 2: Removing the Printer
+
+- The printer frame has cutouts and carry handle holes for easy removal.
+- Two people are recommended for lifting, as the printer weighs approximately 30kg.
+
+   ![Printer Removal](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00003.jpg)
+
+### Step 3: Installing Top Cover and Bowden Tube
+
+- Place the top cover on the printer for temperature stabilization.
+- Install the bowden tube into the quick connector on the side and extruder arm inside the printer.
+
+   ![Top Cover and Bowden Tube](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00006.jpg)
+
+### Step 4: Installing Filament Spool
+
+- Thread the spool holder into the designated hole.
+- Place the filament spool on the holder, ensuring smooth unwinding without twisting.
+
+   ![Filament Spool Installation](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00002.jpg)
+
+### Step 5: Connecting Power
+
+- Connect the power plug to the receptacle, facing the flat side toward the back.
+- Press the power switch to turn on the machine.
+
+   ![Power Connection](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00007.jpg)
+
+### Step 6: What's Next?
+
+- With the printer powered up, use the touchscreen for Wi-Fi setup and filament loading.
+
+   ![Next Steps](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00004.jpg)
+
+# Step 2: How to Connect to Wi-Fi?
+
+## Additional Information
+
+- The MANU Easy 3D Printer 1.0 comes pre-assembled and calibrated with Duet 2 Wifi Electronics board.
+- Connect to the printer using any PC, Mac, or Linux computer with a web browser and a Wi-Fi network.
+- Communication is limited to the Local Area Network, ensuring a safe connection.
+- The printer operates with .gcode files created with slicing software (Simplify3D) and sent via Wi-Fi.
