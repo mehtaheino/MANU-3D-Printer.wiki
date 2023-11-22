@@ -8,5 +8,4 @@ Carefully remove the top layer of packaging, revealing the printer's accessories
 ### Unpack the Printer
 Once the accessories have been removed, lift the printer out of the package. Handle the printer with care to avoid any damage.
 
-https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/5f7a4d4f17991b0a0a7d9201bfdd1379ac40257c/Assets%20-%20Images%20and%20PDF/MHIME3D_00005%20-%20Prepare%20for%20Unboxing.jpg
-
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/5f7a4d4f17991b0a0a7d9201bfdd1379ac40257c/Assets%20-%20Images%20and%20PDF/MHIME3D_00005%20-%20Prepare%20for%20Unboxing.jpg)
