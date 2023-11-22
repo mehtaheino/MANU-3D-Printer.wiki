@@ -56,12 +56,12 @@ For this tutorial, you'll use the printer display and a computer connected to Wi
 ## Wi-Fi Troubleshooting
 
 **Note about 2.4 GHz Networking:**
-- Most Wi-Fi routers automatically handle all devices.
-- Some routers have separate SSIDs for 2.4 GHz and 5 GHz. Connect to the option without "_5G" because the printer uses a 2.4 GHz Wi-Fi module.
-- The router usually doesn't need further configurations, and devices in both GHz ranges can communicate automatically.
-- When using the M587 S"XYZ" P"12345" command, check and use capital letters in the SSID name.
-- Maximum password length is 42 characters; if needed, shorten long SSID or password names.
-**- For Wi-Fi networks without a password, use, for example, P"12345678".**
+* Most Wi-Fi routers automatically handle all devices.
+* Some routers have separate SSIDs for 2.4 GHz and 5 GHz. Connect to the option without "_5G" because the printer uses a 2.4 GHz Wi-Fi module.
+* The router usually doesn't need further configurations, and devices in both GHz ranges can communicate automatically.
+* When using the M587 S"XYZ" P"12345" command, check and use capital letters in the SSID name.
+* Maximum password length is 42 characters; if needed, shorten long SSID or password names.
+* For Wi-Fi networks without a password, use, for example, P"12345678".
 
 **Note:**
 - The web server runs inside the printer and connects only to the local area network. It uses normal HTTP and does not have HTTPS enabled, which may show as "not secure" in browsers like Chrome.
