@@ -133,8 +133,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 343.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -146,6 +145,6 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "fab6ccfddbed24ca",
+  "active": "33dcaef5bb3be297",
   "lastOpenFiles": []
 }

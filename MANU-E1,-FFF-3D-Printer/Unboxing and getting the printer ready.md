@@ -1,4 +1,4 @@
-**Step 1: Unboxing**
+## Step 1: Unboxing
 
 1. **Inspect the Package:** Upon receiving your package, carefully inspect it for any signs of damage or tampering. Ensure that the shipping labels and warning stickers are intact.
     
