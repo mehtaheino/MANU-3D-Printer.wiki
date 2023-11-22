@@ -7,4 +7,3 @@ Place the package securely on a flat, stable surface. Locate the opening seam an
 Carefully remove the top layer of packaging, revealing the printer's accessories. Gently lift out each accessory and set them aside in a safe place.
 ### Unpack the Printer
 Once the accessories have been removed, lift the printer out of the package. Handle the printer with care to avoid any damage.
-
