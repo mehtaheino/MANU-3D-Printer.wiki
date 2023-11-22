@@ -78,6 +78,7 @@ Follow these steps to set up Simplify3D for your MANU Easy 3D Printer 1.0:
    - Think of it as creating a loaf of bread in reverse, building slice by slice.
 
 ## 10. **Creating STL Files:**
-    - Export 3D models in .STL file format from 3D modeling software.
-    - Check export file properties, ensuring recommended values for high-quality parts (0.05mm deviation and 3 degrees or less).
-    - Alternatively, download ready STL files from free websites like thingiverse.com, grabcad.com, or myminifactory.com.
+   - Export 3D models in .STL file format from 3D modeling software.
+   - Check export file properties, ensuring recommended values for high-quality parts (0.05mm deviation and 3 degrees or less).
+   - Alternatively, download ready STL files from free websites like thingiverse.com, grabcad.com, or myminifactory.com.
+
