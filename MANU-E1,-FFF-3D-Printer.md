@@ -4,35 +4,49 @@ After receiving the package, make sure that you are opening the box the correct 
 
 Place the package on the floor and cut open the tape on top.
 
-The package contains on top all the accessories, and below them, the printer.
+The package contains on top all the accessories, and below them, the printer.-
 
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/0e72329aa629389b13c7588b254d58ca731b2a84/Assets%20-%20Images%20and%20PDF/MHE3DP1Opening%20the%20cardboard%20box.jpg)
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00005.jpg)
 
-## Included Accessories:
+## Accessories
 
+Included in the box
 1. Power supply
 2. Extra Hot-end package
 3. Power cord
 4. Bowden tube
 5. Spool holder
-6. Stylus: Enables easier touchscreen operation
-7. Hex key set:
-   a. 1.5mm
-   b. 2mm
-   c. 2.5mm
-   d. 3mm (used for removing fan cover and hotend)
-8. Side Cutters: For cleaning filament ends and support materials from printed parts
-9. Spatula set: For removing printed parts and cleaning the build plate
-10. Brush set:
-    a. Nylon brush: Cleans extruder motor gear and inside the machine
-    b. Brass brush (Black): Normal nozzle cleaning; tough extruder gear cases
-    c. Stainless steel brush (Grey): Tough nozzle cleaning
-11. Two build plates:
-    - Standard Manu Easy Acrylic Build Plate suitable for printing PLA filament
-12. Top plate: Recommended for maintaining machine warmth and stability during printing
-+ Two spools of PLA filament (1.75mm diameter)
+6. Stylus
+Can be used to operate the touch screen more
+easily
+8. Hex key set
+a. 1.5mm
+b. 2mm
+c. 2.5mm
+d. 3mm (used to remove fan cover and hotend)
+9. Side Cutters
+Used to clean the filament (end of spool) and
+clean support materials from the printed parts
+10. Spatula set
+Used to remove printed parts & cleaning the
+build plate
+11. Brush set
+a. Nylon brush: cleaning extruder motor gear and
+inside the machine
+b. Brass brush (Black): Cleaning nozzle in normal
+cases. Cleaning extruder gear in difficult cases.
+c. Stainless steel brush (Grey color): Cleaning nozzle
+in difficult cases.
+12. Two build plates
+The standard Manu Easy Acrylic Build Plate
+suitable for printing PLA filament
+13. Top plate
+Recommended to use to keep the machine more
+warm and stable during printing
++Two spools of PLA filament (diameter 1.75mm)
 
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/0e72329aa629389b13c7588b254d58ca731b2a84/Assets%20-%20Images%20and%20PDF/MHE3DP1Accessories.png)
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00009.jpg)
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00008.jpg)
 
 ## Opening the first layer of the box
 
@@ -51,13 +65,13 @@ Note about packaging: Save the product packaging and protection foams in case of
 
 ## Install the top cover and the bowden tube.
 
-Place the top cover [1.] on the top of the printer. It helps to stabilize the print temperature and improves print quality. Install the Bowden tube into the quick connector hole on the side of the printer [2.] and on the extruder arm inside the printer [3.].
+Place the top cover [1.] on the top of the printer. It helps to stabilize the print temperature and improves print quality. Install bowden tube into hole the quick connector at side of printer [2.] and on the extruder arm inside the printer [3.].
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00006.jpg)
 
 ## Install the filament spool
 
-Thread the spool holder [1.] manually into hole [2.] with moderate force. Position a filament spool [3.] on the holder ensuring that the filament [4.] can smoothly feed from the spool to the inlet. Ensure the spool's rotation matches the pictured side as it's crucial for the filament to unwind freely without tangling. Gently push the filament into the tube until it moves freely as far as it can go.
+Thread the spool holder[1.] by hand into hole [2.] with a medium tight force. Place a filament spool [3.] on the filament holder so that filament [4.] can make its way safely from the spool to the inlet. Make sure the rotation side is as pictured because it is very important that the spool unwinds freely without twisting. Push filament in the tube as far as it goes freely.
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00002.jpg)
 
@@ -73,54 +87,39 @@ Now the printer is powered up and we are ready to use the touchscreen to setup W
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00004.jpg)
 
-# Step 2: Connecting to Wi-Fi
+# Step 2. How to connect to Wifi?
 
 ## Info
 
-The MANU Easy 3D Printer 1.0 arrives fully assembled and factory calibrated, equipped with the Duet 2 Wifi Electronics board. To connect, you'll need any PC, Mac, or Linux computer with a web browser and access to a Wi-Fi network. All communication occurs within the Local Area Network (LAN), ensuring safety as there's no connection to the wide area network (internet).
+MANU Easy 3D Printer 1.0 comes ready assembled and factory calibrated with Duet 2 Wifi Electronics board, To be able to connect you need any PC, Mac or Linux computer with a web browser and a wifi network. All communication is done inside Local Area Network. There is no connection to the wide area network (internet) so it is safe to use. The printer works with .gcode files that are created with slicing software (Simplify3D) and sent to the printer via Wi-Fi connection.
 
-This printer operates using .gcode files generated through slicing software (like Simplify3D) and sends these files to the printer via a Wi-Fi connection.
+(Picture 1)
 
 For this tutorial, we need to use the printer display and computer which is connected to the wifi.
 
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/6901362cb25f9a370515b911f04842909a738943/Assets%20-%20Images%20and%20PDF/OHMHE3DP1Info.png)
-
 ## Connecting the printer to Wi-Fi
 
-To connect the printer to your Wi-Fi network, follow these steps:
+Connect the printer to Wi-Fi network by pressing the Console-button on display You will need to check your Wi-Fi name (SSID) and password. The display’s right top corner (button 2) will show the On-Screen-Keyboard. From the opened screen you can click Shift-button to display more characters.
 
-1. Press the Console button on the display.
-2. Check your Wi-Fi name (SSID) and password.
-3. Access the On-Screen Keyboard by tapping the top right corner of the display (button 2).
-4. Use the Shift button on the opened keyboard screen to display additional characters if needed.
-
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/6901362cb25f9a370515b911f04842909a738943/Assets%20-%20Images%20and%20PDF/OHMHE3DP1Connecting%20the%20printer%20to%20Wi-Fi.png)
+(Picture 2)
 
 ## Configuring the Wi-Fi
 
-1. Type in M552 S0 and press ↵. Note: For first-time use only, necessary if the printer is already connected or showing network errors.
-2. Enter the Wi-Fi network name and password using the following format: M587 S"Wi-Fi network name" P"Wi-Fi password" and press ↵. For instance, if your Wi-Fi network name is XYZ and the password is 12345, type: M587 S"XYZ" P"12345" and press ↵.
-3. Finally, type and send M552 S1 and press ↵. Wait for a moment as the printer connects to the network. The printer's IP address will then display in the console.
-4. If there's an error in typing the network name, you can delete all saved Wi-Fi networks with M588 S"*" by pressing ↵ and start the process again (note: send it when the Wi-Fi is idle, M552 S0).
+First type in M552 S0 and press ↵. Note: First time use only, required if the printer is already connected or is giving network error. Next, type in the Wi-Fi network name and password as follows: M587 S”Wi-Fi network name” P”Wi-Fi password” and press ↵. If, for example, your Wi-Fi network name is XYZ and password is 12345, type in: M587 S”XYZ” P”12345” and press ↵. Finally type in and send M552 S1 and press ↵. Wait for a moment while it connects to the network. The printer will then display its IP-address in the console. If there was mistake while typing the network name, you can delete all the saved Wi-Fi networks with M588 S”*” and pressing ↵ and starting from beginning again (note, it has to be sent when wifi is idle, M552 S0).
 
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/6901362cb25f9a370515b911f04842909a738943/Assets%20-%20Images%20and%20PDF/OHMHE3DP1Configuring%20the%20Wi-Fi.png)
+(Picture 2)
 
-## Connecting for the First Time
+## Connecting first time
 
-1. Confirm that the printer is successfully connected and take note of the IP address displayed.
-2. Ensure that the Wi-Fi name is correct and that your computer is connected to the same network.
+First check that printer is connected successfully and note down the IP address given in the display. Make sure that the wifi name is correct and computer is connected to the same network
 
 (Picture 3,4 Network selected in Windows 10)
 
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/6901362cb25f9a370515b911f04842909a738943/Assets%20-%20Images%20and%20PDF/OHMHE3DP1Connecting%20first%20time.png)
+## Connecting first time
 
-## Connecting for the First Time
+The printer comes with wifi disabled (Wifi OFF) and without any known networks. Check the IP address from screen and connect in the same wifi. Go to System tab->
 
-1. Ensure the printer's Wi-Fi is disabled (Wifi OFF) and no networks are configured.
-2. Check the IP address displayed on the screen and connect your computer to the same Wi-Fi network.
-3. Navigate to the System tab.
- 
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/6901362cb25f9a370515b911f04842909a738943/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Connecting%20first%20time.png)
+(Picture 5 Note: The web server is running inside the printer and is only connecting to the local area network. The connections is normal HTTP and does not have HTTPS enabled. Therefore it may show not secure in browsers like Chrome (in picture))
 
 ## Open Config.g
 
@@ -146,7 +145,7 @@ Note about 2.4 GHz networking:
 ● Maximum password length: Maximum command lenght is 42 characters in the current display on-screen-keyboard version. If you have very long SSID name or password name, it may be necessary to shorten them.
 ● Wi-Fi network without password, use for example P”12345678” instead for the password.
 
-# Step 3. Simplify3D
+Step3. # Simplify3D
 
 ## Install Simplify3D
 
