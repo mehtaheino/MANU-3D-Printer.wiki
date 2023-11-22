@@ -119,8 +119,7 @@ To connect the printer to your Wi-Fi network, follow these steps:
 1. Ensure the printer's Wi-Fi is disabled (Wifi OFF) and no networks are configured.
 2. Check the IP address displayed on the screen and connect your computer to the same Wi-Fi network.
 3. Navigate to the System tab.
-   - (Picture 5 Note: The web server operates within the printer and connects solely to the local area network. It uses normal HTTP and may display as "not secure" in browsers like Chrome (as shown in the picture)).
-
+ 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/6901362cb25f9a370515b911f04842909a738943/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Connecting%20first%20time.png)
 
 ## Open Config.g
