@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and getting the printer ready.md",
+                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and Getting the Printer Ready.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and getting the printer ready.md",
+                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and Getting the Printer Ready.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and getting the printer ready.md",
+                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and Getting the Printer Ready.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,11 +125,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and getting the printer ready.md"
+                "file": "MANU-E1,-FFF-3D-Printer/Unboxing and Getting the Printer Ready.md"
               }
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -145,6 +146,6 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "33dcaef5bb3be297",
+  "active": "fab6ccfddbed24ca",
   "lastOpenFiles": []
 }

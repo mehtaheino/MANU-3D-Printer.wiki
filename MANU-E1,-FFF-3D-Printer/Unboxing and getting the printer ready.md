@@ -1,4 +1,4 @@
-## Step 1: Unboxing
+# Unboxing and Getting the Printer Ready
 ### Inspect the Package:
 Upon receiving your package, carefully inspect it for any signs of damage or tampering. Ensure that the shipping labels and warning stickers are intact.
 ### Prepare for Unboxing:
