@@ -4,46 +4,33 @@ After receiving the package, make sure that you are opening the box the correct 
 
 Place the package on the floor and cut open the tape on top.
 
-The package contains on top all the accessories, and below them, the printer.-
+The package contains on top all the accessories, and below them, the printer.
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00005.jpg)
 
-## Accessories
+## Included Accessories:
 
-Included in the box
 1. Power supply
 2. Extra Hot-end package
 3. Power cord
 4. Bowden tube
 5. Spool holder
-6. Stylus
-Can be used to operate the touch screen more
-easily
-8. Hex key set
-a. 1.5mm
-b. 2mm
-c. 2.5mm
-d. 3mm (used to remove fan cover and hotend)
-9. Side Cutters
-Used to clean the filament (end of spool) and
-clean support materials from the printed parts
-10. Spatula set
-Used to remove printed parts & cleaning the
-build plate
-11. Brush set
-a. Nylon brush: cleaning extruder motor gear and
-inside the machine
-b. Brass brush (Black): Cleaning nozzle in normal
-cases. Cleaning extruder gear in difficult cases.
-c. Stainless steel brush (Grey color): Cleaning nozzle
-in difficult cases.
-12. Two build plates
-The standard Manu Easy Acrylic Build Plate
-suitable for printing PLA filament
-13. Top plate
-Recommended to use to keep the machine more
-warm and stable during printing
-+Two spools of PLA filament (diameter 1.75mm)
+6. Stylus: Enables easier touchscreen operation
+7. Hex key set:
+   a. 1.5mm
+   b. 2mm
+   c. 2.5mm
+   d. 3mm (used for removing fan cover and hotend)
+8. Side Cutters: For cleaning filament ends and support materials from printed parts
+9. Spatula set: For removing printed parts and cleaning the build plate
+10. Brush set:
+    a. Nylon brush: Cleans extruder motor gear and inside the machine
+    b. Brass brush (Black): Normal nozzle cleaning; tough extruder gear cases
+    c. Stainless steel brush (Grey): Tough nozzle cleaning
+11. Two build plates:
+    - Standard Manu Easy Acrylic Build Plate suitable for printing PLA filament
+12. Top plate: Recommended for maintaining machine warmth and stability during printing
++ Two spools of PLA filament (1.75mm diameter)
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00009.jpg)
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00008.jpg)
