@@ -1,1 +1,1 @@
-markdown-toc -i README.md
+<!-- toc -->
