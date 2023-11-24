@@ -113,6 +113,8 @@ The printer comes with Wi-Fi disabled (Wi-Fi OFF) and without any known networks
 
 Browse and click on another file named Config.g.
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/94dde86da3d1c739e08963030023340839af2895/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Open%20Config.g_1.png)
+
 ## Find the line M552
 
 Locate the line M552 at the beginning of the config.g document. Modify the line to:
