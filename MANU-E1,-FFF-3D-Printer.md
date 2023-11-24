@@ -146,7 +146,7 @@ Note regarding 2.4 GHz networking:
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/47808bc38e21f0058accfe13d71a58456b029eea/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Simplify3D.png)
 
-https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/b498a2a47ed2980d9d3d12ea853032d1f8d58f34/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Simplify3D%20First%20Page.png
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/b498a2a47ed2980d9d3d12ea853032d1f8d58f34/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Simplify3D%20First%20Page.png)
 
 ## Download Material Printing Profiles (.fff files)
 
@@ -170,11 +170,15 @@ Ensure you select and use the appropriate profile corresponding to the filament 
 IMPORTANT:
 Ensure you use the correct slicing profile. Using the wrong profile might lead to printer crashes and could potentially damage your 3D print or the printer itself.
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/10b17473076139d1262a9a4e0f9680aad0e87ab2/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Import%20Material%3Fslicing%20profile.png)
+
 ## Import your STL file
 
 - Press the Import button to bring in your STL file.
 - Locate your file and open it.
 - The model will appear on the main page of Simplify3D.
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/10b17473076139d1262a9a4e0f9680aad0e87ab2/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Import%20your%20STL%20file.png)
 
 ## Choose the profile
 
@@ -190,6 +194,8 @@ Ensure you use the correct slicing profile. Using the wrong profile might lead t
 
 IMPORTANT:
 Double-check that you've selected the correct profile. Using the wrong profile can potentially damage your print or printer!
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/10b17473076139d1262a9a4e0f9680aad0e87ab2/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Choose%20the%20profile.png)
 
 ## Profile setting
 
