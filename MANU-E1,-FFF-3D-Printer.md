@@ -131,222 +131,183 @@ Note regarding 2.4 GHz networking:
 ーInstall simplify3D software
 ーOpen the software.
 
-(Picture 8,9)
-
 ## Download Material Printing Profiles (.fff files)
 
-Make sure to download the latest version of profiles from (https://wiki.mehtaheino.com/manu-easy-1-0)
+Ensure you download the latest profiles from https://wiki.mehtaheino.com/manu-easy-1-0.
 
-Download profile for the material that you are going to print.
+Download the profile corresponding to the material you intend to print with.
 
-The Manu Easy 3D Printer supports currently Cura and Simplify3D Software.
+The Manu Easy 3D Printer currently supports Cura and Simplify3D Software.
 
-Select the folder for Simplify3D and download the .fff profiles the correct material.
+For Simplify3D, navigate to the folder and download the .fff profiles for the specific material.
 
-Make sure to use the correct profile for the filament that is used.
-
-(Picture 10)
+Ensure you select and use the appropriate profile corresponding to the filament you are using.
 
 ## Import Material slicing profile (FFF)
 
-ーClick on “Import FFF profile”.
-ーChoose downloaded profile and import the profile.
+- Click on “Import FFF profile”.
+- Select the downloaded profile and import it.
 
 IMPORTANT:
-Make sure to use correct slicing profile. Wrong profile may cause the printer to crash and potentially break your 3D print / printer.
-
-(Picture 11)
+Ensure you use the correct slicing profile. Using the wrong profile might lead to printer crashes and could potentially damage your 3D print or the printer itself.
 
 ## Import your STL file
 
-一Press the Import button to import your STL file.
-一Locate your file and open it.
-一The model will appear on the main page of simplify3d.
-
-(Picture 12)
+- Press the Import button to bring in your STL file.
+- Locate your file and open it.
+- The model will appear on the main page of Simplify3D.
 
 ## Choose the profile
 
 - Edit process 1
 
-- > Add one process if there are none.
-- > Simplify3D processes can be used to change settings while printing. (See advanced tutorial)
+- > Add a process if there are none.
+- > Simplify3D processes allow changing settings during printing (refer to the advanced tutorial).
 
 - Select Profile
 
-- > Choose the profile for the material you are printing.
-- > If you do changes like disable/enable supports then click “Update Profile” to save the changes.
+- > Choose the profile corresponding to the material you are using.
+- > If you make changes like disabling/enabling supports, click “Update Profile” to save the changes.
 
 IMPORTANT:
-Check carefully that you have the right profile. Choosing the wrong profile can cause a damage on your print or printer!
-
-(Picture 13)
+Double-check that you've selected the correct profile. Using the wrong profile can potentially damage your print or printer!
 
 ## Profile setting
 
-ーEnable support if your model has overhang more than 50 degree.
-ーSet the infill percentage if needed.
-ーPress OK to continue.
+- Enable support if your model has overhangs exceeding 50 degrees.
+- Adjust the infill percentage if necessary.
+- Press OK to proceed.
 
-_If you need to customize any settings, click “Show Advanced”. Some usual modifications are for example Support type: Everywhere or Build platform only. Perimeters (walls) count can be increased to have more strength. See advanced tutorial for more info._
+_If you require customizing settings, click “Show Advanced”. Some common modifications include Support type: Everywhere or Build platform only. Increasing perimeter (wall) count can enhance strength. Refer to the advanced tutorial for more information._
 
-(Picture 14)
-
-## Profile setting
-
-ーEnable support if your model has overhang more than 50 degree.
-ーSet the infill percentage if needed.
-ーPress OK to continue.
-
-_If you need to customize any settings, click “Show Advanced”. Some usual modifications are for example Support type: Everywhere or Build platform only.
-Perimeters (walls) count can be increased to have more strength. See advanced tutorial for more info._
-
-(Picture 15,16)
+(Picture)
+Ensure to rotate the part for a stable first layer.
+-> Double-click the part to open the side panel on the right. From there, you can make position, scale, and rotation adjustments.
+Press “Prepare to print” when your model and profile settings are ready.
 
 ## Save g-code
 
-ーCheck your model on preview
-> You can check your model by layer to layer.
-> Slide the layers bar on bottom to view individual layers and to troubleshoot if there is any problems.
-ーChoose Toolpaths to Disk.
-ーSave the created g-code
-ーThe g-code file is later sent to the printer.
+- Review your model using the preview:
+> Examine your model layer by layer.
+> Slide the layers bar at the bottom to inspect individual layers and troubleshoot any issues.
 
-(Picture 17)
+- Select "Toolpaths to Disk".
+- Save the generated g-code file.
+- Later, this g-code file will be sent to the printer.
 
 ## How 3D Printing Works?
 
 1. Create 3D Model
-3D Model can be created using CAD software like Autodesk Fusion 360, Solidworks and others. Printer uses stl file format. Or, ready 3D Models can be also downloaded from thingiverse.com, grabcad.com for free.
+   - Utilize CAD software (e.g., Autodesk Fusion 360, Solidworks) to design the 3D model in STL file format. Alternatively, download ready-made 3D models from platforms like thingiverse.com, grabcad.com.
 
 2. Slicing 3D Model
-After importing STL file (3D Model) to the slicing software, it is prepared (gcode, movement commands) to use in the 3D Printer.
+   - Import the STL file into slicing software for preparation (gcode generation, movement commands) compatible with the 3D Printer.
 
 3. 3D Printing
-Browse the gcode file (prepared file from slicing software) and click to print.
+   - Load the prepared gcode file onto the 3D Printer and initiate the printing process.
 
 4. 3D Model ready to use
-When printing is ready, remove the part from the machine.
-Post-processing may be required depending on geometry (supports).
+   - Remove the printed part from the machine. Post-processing might be needed based on the part's geometry (e.g., support removal).
+
 
 ## About the slicing process
 
-Additive manufacturing, or 3D printing as itʼs often called, is a manufacturing process that has been developing steadily since 1984. Invented by Charles (Chuck) Hull in 1983, the process allows three-dimensional objects to be printed from digital data. 3D printing (or additive manufacturing) is a process of making three dimensional solid objects from a digital file. The creation of a 3D printed object is achieved using additive processes. In an additive
-process an object is created by laying down successive 2D layers of materials, layer by layer until the object is created. Each of these layers can be seen as a thinly sliced horizontal cross-section of the eventual object. 3D printing is a bit like making a loaf of bread in reverse. ʻImagine baking each individual slices of bread and then gluing them together into a whole loaf (as opposed to making a whole loaf and then slicing it, like a baker does). 3D printing is the process of creating an object, from thousands of tiny slices; slice by slice.
+Additive manufacturing, commonly known as 3D printing, has been steadily evolving since 1984. Charles (Chuck) Hull invented it in 1983, enabling the printing of three-dimensional objects from digital data. 3D printing, or additive manufacturing, constructs three-dimensional solid objects from a digital file. It employs additive processes wherein an object is built by depositing successive 2D layers of materials, layer by layer, until the entire object is formed. Each layer represents a thinly sliced horizontal cross-section of the final object. To visualize it, 3D printing is akin to creating a loaf of bread in reverse. Instead of baking a whole loaf and then slicing it, as a baker does, it involves baking individual slices and assembling them into a complete loaf. In 3D printing, an object is created from numerous tiny slices, assembled slice by slice.
 
 ## About Creating STL files
 
-一You can export 3D Models in .STL file format in almost any 3D Modeling software like Solidworks.
-一Its important to check the stl export file properties, such as angular tolerances and deviation (we recommend 0.05mm deviation and 3 degrees or less for high quality parts.)
-一Another option is to download ready stl file directly from free websites such as thingiverse.com, grabcad.com, myminifactory.com
-
-(Pciture 18)
+- You can export 3D Models to .STL file format using various 3D Modeling software like Solidworks.
+- It's crucial to verify the STL export file properties, including angular tolerances and deviation (recommended: 0.05mm deviation and 3 degrees or less for high-quality parts).
+- Alternatively, ready-made STL files can be directly downloaded from free websites like thingiverse.com, grabcad.com, myminifactory.com.
 
 # Step 4. First print on MANU Easy
 
 ## Info
 
-Requirements are:
-1. Filament spool 1.75mm diameter (PLA filament comes with the printer)
-2. Build plate which is suitable for the material (Acrylic build plate comes with the printer)
-2.1. Different materials need different types of build plate.
-2.2. Acrylic build plate works for PLA (most common printing material).
-3. Slicing software ready to make gcode files from STL 3D models (Simplify3D – Recommended)
+Requirements:
+1. Filament spool with a 1.75mm diameter (PLA filament included with the printer)
+2. Build plate suitable for the material (Acrylic build plate provided with the printer)
+   2.1. Different materials require specific build plates.
+   2.2. Acrylic build plate suitable for PLA (most common printing material).
+3. Slicing software capable of generating gcode files from STL 3D models (Simplify3D – Recommended)
 4. Correct material profile for the slicing software (.fff file for Simplify3D; .fff contains settings for the printers & printing materials)
-5. Wi-Fi setup ready to send or upload gcode files to 3D printer
-
-(Picture 19)
+5. Wi-Fi setup ready to send or upload gcode files to the 3D printer
 
 ## Inserting the build plate
 
-Manu Easy 3D Printer has a self calibrating build platform.
-Prints are done on plastic plates and it is very important to use correct plate that supports the filament.
-For PLA print, use the Acrylic buildplate (supplied with the printer)
-The machine may crash if print is started without buildplate so always remember to insert it first.
-Make sure to check that the plate is sufficiently clean and doesn't have any protective film or leftover prints on it (the supplied plates are fully ready to use out of box).
-
-(Picture 20)
+The Manu Easy 3D Printer features a self-calibrating build platform.
+Prints are conducted on plastic plates, and it's crucial to use the correct plate compatible with the filament.
+For PLA prints, utilize the Acrylic build plate provided with the printer.
+Never start a print without inserting the build plate, as it may lead to machine crashes.
+Ensure the plate is clean and free from any protective film or residual prints (the supplied plates are ready to use out of the box).
 
 ## Prepare filament spool
 
-Check the filament wire end.
-If it is deformed, make sure to cut the deformed part at the end for easier loading process. (sidecutters are included with the machine).
-It is highly recommended to clean the end of nozzle before loading but it should be fine as long as it moves in the teflon tube without a lot force while inserting.
-
-(Picture 21)
+Inspect the filament wire end.
+If deformed, trim the deformed part at the end for smoother loading (sidecutters are included).
+Although it's highly recommended to clean the nozzle end before loading, ensure it smoothly moves through the Teflon tube without excessive force during insertion.
 
 ## Loading the spool
 
-First make sure filament spool is seated properly as shown in picture. 
-Make sure it is not tangled to twisted.
-Make sure the spool is unwinding towards the back to ensure it works properly.
-The filament has to be pushed inside the teflon tube until it reaches the end of tube.
-There is currently two ways to load filament.
-● Run the extruder motor from display
-● Manual insertion
-
-(Picture 22)
+Ensure the filament spool is correctly seated, following the indicated image.
+Check for any tangling or twisting.
+Ensure the spool unwinds toward the back for proper functionality.
+Push the filament into the Teflon tube until it reaches the tube's end.
+There are currently two methods for loading filament:
+- Use the display to run the extruder motor.
+- Manually insert the filament.
 
 ## Preheat the machine
 
-Currently the nozzle has to be preheated before inserting filament.
-There is a shortcut [1] at the printer display to heat up the nozzle to 200 degrees.
+The nozzle needs to be preheated before inserting filament.
+Use the shortcut [1] on the printer display to heat the nozzle to 200 degrees.
 
-_Make sure not to touch the nozzle while it's hot!_
-
-(Picture 23)
+_Remember, avoid touching the hot nozzle!_
 
 ## Insert the filament (display)
 
 After the nozzle has preheated:
-● [1] Run the extruder motor from display
-● [2] Push the filament by hand just a little bit so that the motor is able to catch it (you will feel that now it is being pulled slowly in)
-● [2] You have to repeat the Extrude 10mm button click 3-4 times until there is filament coming out of the nozzle (inspect inside machine).
-Make sure the extruded filament color matches the spool color. Now the nozzle is filled with the new material and is ready to print.
 
-_Note: Carefully pull the filament string from inside machine after loading. Do not touch the hot nozzle! Use a soft brass brush to clean nozzle if dirty (comes with the printer)._
+● [1] Activate the extruder motor from the display.
+● [2] Slightly push the filament by hand to assist the motor in grabbing it (you'll feel it being slowly pulled in).
+● [3] Click the 'Extrude 10mm' button 3-4 times until filament comes out of the nozzle (check inside the machine).
+   
+Ensure the extruded filament matches the spool color. Now the nozzle is filled with the new material and ready for printing.
 
-(Picture 24, 25, 26)
+_Note: After loading, gently pull the filament string from inside the machine. Avoid touching the hot nozzle! Use a soft brass brush (included) to clean the nozzle if it's dirty._
 
 ## Insert the filament (Manually)
 
-This method is usefully for quick filament changes.
-After the nozzle is preheated, it is possible to move filament manually.
-For this we need to manually operate the toolhead (arm) and then push the wire in or pull it out.
+This method is useful for quick filament changes.
+After preheating the nozzle, you can manually control the filament.
 
-_By turning the lever [1], we can release the filament. This allows to manually push filament in or out. [2]_
-
-(Picture 27,28)
+_Manually operate the toolhead (arm) to insert or remove the filament by turning the lever [1]. This releases the filament, enabling manual push or pull [2]._
 
 ## Starting the first print
 
-Now after filament is loaded and printing bed is inserted we can send our first gcode.
-[1] Just click upload and start and navigate to the print file and send it.
-[2] There is also ready sample prints in the printer that can be started with the web user interface. Just browse to jobs tab and there should be ready samples folder.
-
-(Picture 29)
+Now that the filament is loaded and the printing bed is inserted, you can initiate your first print.
+[1] Click "upload and start," then navigate to the print file and send it.
+[2] Alternatively, there are preloaded sample prints available on the printer accessible through the web user interface. Go to the jobs tab and look for the ready samples folder.
 
 ## Inspecting first layer and proper starting
 
-It is recommended to check that the first layers starts well without problems.
-The printer cleans nozzle in corner of plate before starting [1]
-The first layer should look somewhat similar to the image on right [2]. 
-If there is no material coming out, then recheck the loading process.
+It's advisable to inspect the initial layers to ensure they start smoothly without any issues.
+The printer typically cleans the nozzle in the corner of the plate before starting [1].
+The first layer should resemble the image shown on the right [2].
+If there's no material extruding, double-check the filament loading process.
 
-_If you are still experiencing problems, feel free to contact support@mehtaheino.com_
+_If problems persist, don't hesitate to reach out to support@mehtaheino.com for assistance._
 
-(Picture 30)
+## Removing the part
 
-## Removing the part.
+When removing the part, it's essential to:
 
-To remove the part is important to:
-1. Not to bend the plate too much.
-2. Be careful not to hurt yourself while removing.
-The part is printed on a raft layer which helps removing a lot and works with almost any printing filament.
-After print is ready, bend the plate carefully and check if the part already pops out. If not, you may need to use the supplied spatula tools to peel in between the first layer and the plate.
-After it is removed, make sure to remove any pieces of plastic from the plate. Reinsert the plate and its ready to print again.
+1. Avoid excessive bending of the plate.
+2. Exercise caution to prevent any injuries during removal.
 
-(Picture 31)
+The part is printed on a raft layer, which significantly aids in the removal process and is compatible with almost any printing filament. Once the print is completed, carefully flex the plate to check if the part detaches automatically. If it doesn't, use the provided spatula tools to gently separate the first layer from the plate.
+
+After removal, thoroughly clean any residual plastic from the plate. Reinsert the plate, and it's ready for the next print.
 
 # Step 5. Material selection guide
 
@@ -357,10 +318,12 @@ There are currently three main groups of filament supported in the Manu Easy 3D 
 - Polypropene
 - Thermoplastic Urethanes
 - PETG
-The extruder design makes fiber reinforced special filaments work really well in the printer. The usage of plastic build plates ensures that there are no first layer issues with the right combination of plate material and the filament, even with the most difficult to print materials.
+
+The extruder design enables the efficient printing of fiber-reinforced special filaments. Additionally, the use of plastic build plates guarantees the prevention of first layer issues through the proper combination of plate material and filament, even when dealing with the most challenging printing materials.
 
 ## Top facts about the Manu Easy 3D Printer
-The first layer relies on an accurate co-polymerization reaction between the filament and the bed. Accurately adjusted first layer temperature makes the part stick just the right amount. There is no need for tape or glue while printing, and the print repeats always same way without extra hassle. There is no heated bed and because of this, there is very minimum amount of fine particles created in the printing process in air.
+
+The first layer relies on an accurate co-polymerization reaction between the filament and the bed. Accurately adjusting the first layer temperature ensures the ideal adhesion of the part. No tape or glue is needed during printing, ensuring consistent results without any additional effort. With no heated bed, the printing process generates very few fine particles in the air.
 
 ## Selecting the right combination of material, build plate & nozzle
 Build plate Nozzle Feature
