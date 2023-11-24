@@ -86,6 +86,8 @@ For this tutorial, we need to use the printer display and computer which is conn
 
 To connect the printer to a Wi-Fi network, press the Console button on the display. You'll need to input your Wi-Fi name (SSID) and password. The On-Screen-Keyboard can be accessed by tapping the right top corner of the display (button 2). Once the keyboard appears, you can click the Shift button to display additional characters.
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/5f7a4d4f17991b0a0a7d9201bfdd1379ac40257c/Assets%20-%20Images%20and%20PDF/OHMHE3DP1Connecting%20the%20printer%20to%20Wi-Fi.png)
+
 ## Configuring the Wi-Fi
 
 To configure the Wi-Fi, follow these steps:
@@ -94,12 +96,18 @@ To configure the Wi-Fi, follow these steps:
 2. Type in the Wi-Fi network name and password using the format: M587 S"Wi-Fi network name" P"Wi-Fi password" and press ↵. For instance, if your Wi-Fi network name is XYZ and password is 12345, type: M587 S"XYZ" P"12345" and press ↵.
 3. Finally, type and send M552 S1 and press ↵ to connect. Wait for a moment while it establishes the network connection. The printer will display its IP address in the console. If there was a mistake while typing the network name, you can delete all saved Wi-Fi networks with M588 S"*" and pressing ↵ and start again (note: it should be sent when the Wi-Fi is idle, M552 S0).
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/5f7a4d4f17991b0a0a7d9201bfdd1379ac40257c/Assets%20-%20Images%20and%20PDF/OHMHE3DP1Configuring%20the%20Wi-Fi.png)
+
 ## Connecting for the first time
 
 First, ensure the printer is successfully connected and note down the IP address displayed. Verify that the Wi-Fi name is correct and your computer is connected to the same network.
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/5f7a4d4f17991b0a0a7d9201bfdd1379ac40257c/Assets%20-%20Images%20and%20PDF/OHMHE3DP1Connecting%20first%20time.png)
+
 The printer comes with Wi-Fi disabled (Wi-Fi OFF) and without any known networks. Check the IP address from the screen and connect to the same Wi-Fi. Go to the System tab.
 (Picture 5 Note: The web server operates within the printer and only connects to the local area network. The connection is normal HTTP and does not have HTTPS enabled. Therefore, it may show as not secure in browsers like Chrome (as shown in the picture).)
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/5f7a4d4f17991b0a0a7d9201bfdd1379ac40257c/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Connecting%20first%20time.png)
 
 ## Open Config.g
 
