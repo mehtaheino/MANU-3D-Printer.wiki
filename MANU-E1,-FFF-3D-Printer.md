@@ -291,12 +291,16 @@ There are currently two methods for loading filament:
 - Use the display to run the extruder motor.
 - Manually insert the filament.
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/deb06095e7c716fac0d6ae43307d567df29a29cc/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Loading%20the%20spoolFirst%20make.png)
+
 ## Preheat the machine
 
 The nozzle needs to be preheated before inserting filament.
 Use the shortcut [1] on the printer display to heat the nozzle to 200 degrees.
 
 _Remember, avoid touching the hot nozzle!_
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/deb06095e7c716fac0d6ae43307d567df29a29cc/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Preheat%20the%20machine.png)
 
 ## Insert the filament (display)
 
@@ -309,6 +313,8 @@ After the nozzle has preheated:
 Ensure the extruded filament matches the spool color. Now the nozzle is filled with the new material and ready for printing.
 
 _Note: After loading, gently pull the filament string from inside the machine. Avoid touching the hot nozzle! Use a soft brass brush (included) to clean the nozzle if it's dirty._
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/deb06095e7c716fac0d6ae43307d567df29a29cc/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Insert%20the%20filament%20(display).png)
 
 ## Insert the filament (Manually)
 
