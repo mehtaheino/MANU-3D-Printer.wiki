@@ -240,11 +240,15 @@ _If you require customizing settings, click “Show Advanced”. Some common mod
 
 Additive manufacturing, commonly known as 3D printing, has been steadily evolving since 1984. Charles (Chuck) Hull invented it in 1983, enabling the printing of three-dimensional objects from digital data. 3D printing, or additive manufacturing, constructs three-dimensional solid objects from a digital file. It employs additive processes wherein an object is built by depositing successive 2D layers of materials, layer by layer, until the entire object is formed. Each layer represents a thinly sliced horizontal cross-section of the final object. To visualize it, 3D printing is akin to creating a loaf of bread in reverse. Instead of baking a whole loaf and then slicing it, as a baker does, it involves baking individual slices and assembling them into a complete loaf. In 3D printing, an object is created from numerous tiny slices, assembled slice by slice.
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/dd962a71359c32f9104d1c38f2b7f450af65662a/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_IAbout%20the%20slicing%20process.png)
+
 ## About Creating STL files
 
 - You can export 3D Models to .STL file format using various 3D Modeling software like Solidworks.
 - It's crucial to verify the STL export file properties, including angular tolerances and deviation (recommended: 0.05mm deviation and 3 degrees or less for high-quality parts).
 - Alternatively, ready-made STL files can be directly downloaded from free websites like thingiverse.com, grabcad.com, myminifactory.com.
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/dd962a71359c32f9104d1c38f2b7f450af65662a/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_About%20Creating%20STL%20files.png)
 
 # Step 4. First print on MANU Easy
 
