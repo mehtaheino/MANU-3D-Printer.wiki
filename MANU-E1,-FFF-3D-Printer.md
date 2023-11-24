@@ -205,10 +205,9 @@ Double-check that you've selected the correct profile. Using the wrong profile c
 
 _If you require customizing settings, click “Show Advanced”. Some common modifications include Support type: Everywhere or Build platform only. Increasing perimeter (wall) count can enhance strength. Refer to the advanced tutorial for more information._
 
-(Picture)
-Ensure to rotate the part for a stable first layer.
--> Double-click the part to open the side panel on the right. From there, you can make position, scale, and rotation adjustments.
-Press “Prepare to print” when your model and profile settings are ready.
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/10b17473076139d1262a9a4e0f9680aad0e87ab2/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Profile%20setting.png)
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/10b17473076139d1262a9a4e0f9680aad0e87ab2/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Profile%20setting2.png)
 
 ## Save g-code
 
@@ -219,6 +218,8 @@ Press “Prepare to print” when your model and profile settings are ready.
 - Select "Toolpaths to Disk".
 - Save the generated g-code file.
 - Later, this g-code file will be sent to the printer.
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/10b17473076139d1262a9a4e0f9680aad0e87ab2/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Save%20g-code.png)
 
 ## How 3D Printing Works?
 
