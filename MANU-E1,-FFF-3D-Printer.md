@@ -59,81 +59,71 @@ Place the top cover [1.] on the top of the printer. It helps to stabilize the pr
 
 ## Install the filament spool
 
-Thread the spool holder[1.] by hand into hole [2.] with a medium tight force. Place a filament spool [3.] on the filament holder so that filament [4.] can make its way safely from the spool to the inlet. Make sure the rotation side is as pictured because it is very important that the spool unwinds freely without twisting. Push filament in the tube as far as it goes freely.
+Thread the spool holder [1.] by hand into hole [2.] with medium tightness. Place a filament spool [3.] on the filament holder so that the filament [4.] can safely move from the spool to the inlet. Ensure the rotation side is as pictured; it's crucial for the spool to unwind freely without twisting. Push the filament into the tube as far as it can go freely.
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00002.jpg)
 
 ## Connecting power
 
-Connect your power plug [2.] on receptacle [1.] facing flat side toward the back of printer. Press the power switch [3.] to turn on the machine. To turn off power, just press the switch in off-position [4.]. To remove the power plug make sure to pull it from the connector frame, not from wire (it has a strain relief safety lock).
+Connect your power plug [2.] to receptacle [1.] with the flat side facing the back of the printer. Press the power switch [3.] to turn on the machine. To turn off the power, press the switch to the off-position [4.]. When removing the power plug, ensure to pull it from the connector frame, not from the wire (it has a strain relief safety lock).
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00007.jpg)
 
 ## Next steps
 
-Now the printer is powered up and we are ready to use the touchscreen to setup Wi-Fi and to load the filament (next steps).
+Now that the printer is powered up, we're ready to use the touchscreen to set up Wi-Fi and load the filament (followed by the next steps).
 
 ![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00004.jpg)
 
-# Step 2. How to connect to Wifi?
+# Step 2. How to connect to Wi-Fi?
 
 ## Info
 
-MANU Easy 3D Printer 1.0 comes ready assembled and factory calibrated with Duet 2 Wifi Electronics board, To be able to connect you need any PC, Mac or Linux computer with a web browser and a wifi network. All communication is done inside Local Area Network. There is no connection to the wide area network (internet) so it is safe to use. The printer works with .gcode files that are created with slicing software (Simplify3D) and sent to the printer via Wi-Fi connection.
-
-(Picture 1)
+MANU Easy 3D Printer 1.0 comes ready assembled and factory calibrated with Duet 2 Wifi Electronics board. To connect, you'll need any PC, Mac, or Linux computer with a web browser and a Wi-Fi network. All communication occurs within the Local Area Network. There is no connection to the wide area network (internet), ensuring safety during use. The printer operates with .gcode files created using slicing software (Simplify3D) and sent to the printer via a Wi-Fi connection.
 
 For this tutorial, we need to use the printer display and computer which is connected to the wifi.
 
 ## Connecting the printer to Wi-Fi
 
-Connect the printer to Wi-Fi network by pressing the Console-button on display You will need to check your Wi-Fi name (SSID) and password. The display’s right top corner (button 2) will show the On-Screen-Keyboard. From the opened screen you can click Shift-button to display more characters.
-
-(Picture 2)
+To connect the printer to a Wi-Fi network, press the Console button on the display. You'll need to input your Wi-Fi name (SSID) and password. The On-Screen-Keyboard can be accessed by tapping the right top corner of the display (button 2). Once the keyboard appears, you can click the Shift button to display additional characters.
 
 ## Configuring the Wi-Fi
 
-First type in M552 S0 and press ↵. Note: First time use only, required if the printer is already connected or is giving network error. Next, type in the Wi-Fi network name and password as follows: M587 S”Wi-Fi network name” P”Wi-Fi password” and press ↵. If, for example, your Wi-Fi network name is XYZ and password is 12345, type in: M587 S”XYZ” P”12345” and press ↵. Finally type in and send M552 S1 and press ↵. Wait for a moment while it connects to the network. The printer will then display its IP-address in the console. If there was mistake while typing the network name, you can delete all the saved Wi-Fi networks with M588 S”*” and pressing ↵ and starting from beginning again (note, it has to be sent when wifi is idle, M552 S0).
+To configure the Wi-Fi, follow these steps:
 
-(Picture 2)
+1. Type in M552 S0 and press ↵. (Note: Required for the first-time use if the printer is already connected or is giving a network error.)
+2. Type in the Wi-Fi network name and password using the format: M587 S"Wi-Fi network name" P"Wi-Fi password" and press ↵. For instance, if your Wi-Fi network name is XYZ and password is 12345, type: M587 S"XYZ" P"12345" and press ↵.
+3. Finally, type and send M552 S1 and press ↵ to connect. Wait for a moment while it establishes the network connection. The printer will display its IP address in the console. If there was a mistake while typing the network name, you can delete all saved Wi-Fi networks with M588 S"*" and pressing ↵ and start again (note: it should be sent when the Wi-Fi is idle, M552 S0).
 
-## Connecting first time
+## Connecting for the first time
 
-First check that printer is connected successfully and note down the IP address given in the display. Make sure that the wifi name is correct and computer is connected to the same network
+First, ensure the printer is successfully connected and note down the IP address displayed. Verify that the Wi-Fi name is correct and your computer is connected to the same network.
 
-(Picture 3,4 Network selected in Windows 10)
-
-## Connecting first time
-
-The printer comes with wifi disabled (Wifi OFF) and without any known networks. Check the IP address from screen and connect in the same wifi. Go to System tab->
-
-(Picture 5 Note: The web server is running inside the printer and is only connecting to the local area network. The connections is normal HTTP and does not have HTTPS enabled. Therefore it may show not secure in browsers like Chrome (in picture))
+The printer comes with Wi-Fi disabled (Wi-Fi OFF) and without any known networks. Check the IP address from the screen and connect to the same Wi-Fi. Go to the System tab.
+(Picture 5 Note: The web server operates within the printer and only connects to the local area network. The connection is normal HTTP and does not have HTTPS enabled. Therefore, it may show as not secure in browsers like Chrome (as shown in the picture).)
 
 ## Open Config.g
 
-Browse and click other file named Config.g
+Browse and click on another file named Config.g.
 
-(Picture 6)
+## Find the line M552
 
-## Find the row M552
-
-There is row M552 in the beginning of the config.g document. Change the row to
-● M552 S1 to have wifi enabled by default (Most Recommended).
-● M552 S0 to have wifi disabled by default Slide
-
-(Picture 7)
+Locate the line M552 at the beginning of the config.g document. Modify the line to:
+- M552 S1 to enable Wi-Fi by default (Most Recommended).
+- M552 S0 to disable Wi-Fi by default.
 
 ## Wi-Fi troubleshooting
 
-Note about 2.4 GHz networking:
-● In most cases Wi-Fi routers automatically handle all devices
-● But in some cases, wifi router may have two separate network names (SSID). In that case make sure to connect to the option without “_5G” in the name because the printer has 2.4 GHz Wi-Fi module and cannot connect to a 5 GHz Wi-Fi network.
-● Usually the router doesn't need any configurations after this and devices in 2.4 GHz and 5 GHz can communicate automatically in local area network. Note about the M587 S”XYZ” P”12345” command.
-● Remember check and use capital letters if any in the SSID name
-● Maximum password length: Maximum command lenght is 42 characters in the current display on-screen-keyboard version. If you have very long SSID name or password name, it may be necessary to shorten them.
-● Wi-Fi network without password, use for example P”12345678” instead for the password.
+Note regarding 2.4 GHz networking:
+- In most cases, Wi-Fi routers automatically handle all devices.
+- However, in some instances, the Wi-Fi router may have two separate network names (SSID). In such cases, ensure connecting to the option without "_5G" in the name because the printer has a 2.4 GHz Wi-Fi module and cannot connect to a 5 GHz Wi-Fi network.
+- Typically, the router doesn't require any configurations afterward, and devices in the 2.4 GHz and 5 GHz range can communicate automatically in the local area network.
+- Note about the M587 S"XYZ" P"12345" command:
+  - Remember to check and use capital letters if any are present in the SSID name.
+  - Maximum password length: The current display on-screen-keyboard version allows a maximum command length of 42 characters. If your SSID name or password is very long, it may be necessary to shorten them.
+  - For Wi-Fi networks without a password, use, for example, P"12345678" instead for the password.
 
-Step3. # Simplify3D
+# Step 3. Simplify3D
 
 ## Install Simplify3D
 
