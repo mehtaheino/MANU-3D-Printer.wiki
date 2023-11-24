@@ -33,8 +33,7 @@ Included in the box:
 12. Top plate (recommended for better machine warmth and stability during printing)
 + Two spools of PLA filament (diameter 1.75mm)
 
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00009.jpg)
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00008.jpg)
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/5f7a4d4f17991b0a0a7d9201bfdd1379ac40257c/Assets%20-%20Images%20and%20PDF/MHE3DP1Accessories.png)
 
 ## Opening the first layer of the box
 
