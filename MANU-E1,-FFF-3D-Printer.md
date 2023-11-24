@@ -271,11 +271,15 @@ For PLA prints, utilize the Acrylic build plate provided with the printer.
 Never start a print without inserting the build plate, as it may lead to machine crashes.
 Ensure the plate is clean and free from any protective film or residual prints (the supplied plates are ready to use out of the box).
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/d1e771405b489b4f32cc7c21ee9945f8fb327904/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Inserting%20the%20build%20plate.png)
+
 ## Prepare filament spool
 
 Inspect the filament wire end.
 If deformed, trim the deformed part at the end for smoother loading (sidecutters are included).
 Although it's highly recommended to clean the nozzle end before loading, ensure it smoothly moves through the Teflon tube without excessive force during insertion.
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/d1e771405b489b4f32cc7c21ee9945f8fb327904/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Prepare%20filament%20spool.png)
 
 ## Loading the spool
 
