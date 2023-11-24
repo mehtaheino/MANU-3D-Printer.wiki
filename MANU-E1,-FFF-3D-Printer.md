@@ -121,6 +121,8 @@ Locate the line M552 at the beginning of the config.g document. Modify the line 
 - M552 S1 to enable Wi-Fi by default (Most Recommended).
 - M552 S0 to disable Wi-Fi by default.
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/8385644cf23319d1b28f3b27931e40b58492be7d/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Find%20the%20row%20M552.png)
+
 ## Wi-Fi troubleshooting
 
 Note regarding 2.4 GHz networking:
@@ -140,6 +142,12 @@ Note regarding 2.4 GHz networking:
 ーInstall simplify3D software
 ーOpen the software.
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/e496368ba791d41461ff7b221b8bdd6282f2d070/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Install%20Simplify3D.png)
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/47808bc38e21f0058accfe13d71a58456b029eea/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Simplify3D.png)
+
+https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/b498a2a47ed2980d9d3d12ea853032d1f8d58f34/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Simplify3D%20First%20Page.png
+
 ## Download Material Printing Profiles (.fff files)
 
 Ensure you download the latest profiles from https://wiki.mehtaheino.com/manu-easy-1-0.
@@ -151,6 +159,8 @@ The Manu Easy 3D Printer currently supports Cura and Simplify3D Software.
 For Simplify3D, navigate to the folder and download the .fff profiles for the specific material.
 
 Ensure you select and use the appropriate profile corresponding to the filament you are using.
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/10b17473076139d1262a9a4e0f9680aad0e87ab2/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Download%20Material%20Printing%20Profiles%20(.fff%20files).png)
 
 ## Import Material slicing profile (FFF)
 
