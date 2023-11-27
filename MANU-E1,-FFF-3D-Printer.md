@@ -323,11 +323,15 @@ After preheating the nozzle, you can manually control the filament.
 
 _Manually operate the toolhead (arm) to insert or remove the filament by turning the lever [1]. This releases the filament, enabling manual push or pull [2]._
 
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/f0ae9323535beb5855eef80950b47564f783b7c6/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Insert%20the%20filament%20(Manually).png)
+
 ## Starting the first print
 
 Now that the filament is loaded and the printing bed is inserted, you can initiate your first print.
 [1] Click "upload and start," then navigate to the print file and send it.
 [2] Alternatively, there are preloaded sample prints available on the printer accessible through the web user interface. Go to the jobs tab and look for the ready samples folder.
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/f0ae9323535beb5855eef80950b47564f783b7c6/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Starting%20the%20first%20print.png)
 
 ## Inspecting first layer and proper starting
 
@@ -337,6 +341,8 @@ The first layer should resemble the image shown on the right [2].
 If there's no material extruding, double-check the filament loading process.
 
 _If problems persist, don't hesitate to reach out to support@mehtaheino.com for assistance._
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/f0ae9323535beb5855eef80950b47564f783b7c6/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Inspecting%20first%20layer%20and%20proper%20starting.png)
 
 ## Removing the part
 
@@ -348,6 +354,8 @@ When removing the part, it's essential to:
 The part is printed on a raft layer, which significantly aids in the removal process and is compatible with almost any printing filament. Once the print is completed, carefully flex the plate to check if the part detaches automatically. If it doesn't, use the provided spatula tools to gently separate the first layer from the plate.
 
 After removal, thoroughly clean any residual plastic from the plate. Reinsert the plate, and it's ready for the next print.
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/f0ae9323535beb5855eef80950b47564f783b7c6/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Removing%20the%20part.png)
 
 # Step 5. Material selection guide
 
