@@ -374,77 +374,8 @@ The extruder design enables the efficient printing of fiber-reinforced special f
 The first layer relies on an accurate co-polymerization reaction between the filament and the bed. Accurately adjusting the first layer temperature ensures the ideal adhesion of the part. No tape or glue is needed during printing, ensuring consistent results without any additional effort. With no heated bed, the printing process generates very few fine particles in the air.
 
 ## Selecting the right combination of material, build plate & nozzle
-Build plate Nozzle Feature
 
-PLA
-- XPLA
-- EPLA
-- Textura (Wood fiber)
-Acrylic (PMMA) Brass
-Rigid easy to print plastic. Made from bio-based products and eco-friendly
-
-Thermoplastic Urethanes
-- TPU-95
-- TPU-85
-- TPU-55
-- Easyflex
-Acrylic (PMMA) Brass
-Most flexible material which is a common urethane rubber
-
-Polypropylene
-- OBC PE
-- PP (PP) Polypropylene Brass
-Soft flexible material which is very durable.
-
-PETG
-- PET
-- PETG (PC) Polycarbonate Brass
-Stiff and very durable plastic.
-
-Carbon Fiber (CF)
-- RIGID X [CF-reinforced PETG] (PC) Polycarbonate Stainless steel
-Excellent chemical, heat and UV-resistance of regular PETG with the strength and stiffness of carbon fibers.
-
-Glass Fiber (GF)
-- Xstrand PP-GF30 (PP) Polypropylene Stainless steel
-Highly resistant 3D polypropylene prints of functional prototypes and demanding industrial applications
-
-Recognizing build plate
-Build plate Sanding
-
-PLA
-- XPLA
-- EPLA
-- Textura (Wood fiber)
-Acrylic (PMMA) One dot Machine sanding 120
-Hand sanding 240
-
-Thermoplastic Urethanes (TPU)
-- TPU-95
-- TPU-85
-- TPU-55
-Acrylic (PMMA) One dot Machine sanding 120
-Hand sanding 240
-
-Polypropylene
-- OBC PE
-- PP (PP) Polypropylene
-Polypropylene Three dots Hand sanding 240
-Machine sanding 320
-
-PETG
-- PET
-- PETG (PC) Polycarbonate
-Two dots Machine sanding 120
-
-Carbon Fiber PETG (CF)
-- RIGID X [CF-reinforced PETG] (PC) Polycarbonate Two dots Machine sanding 120
-
-Glass Fiber PP (GFPP)
-- Xstrand PP-GF30 (PP) Polypropylene Three dots Machine sanding 120
-
-Nylon
-- Adura Nylon Four dots
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/ba6f5ee02824aaec877787ac31fcd7e1d96d6057/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Selecting%20the%20right%20combination%20of%20material%2C%20build%20plate%20%26%20nozzle.png)
 
 # Step 6. Slicing best practices / Generating Gcode
 
