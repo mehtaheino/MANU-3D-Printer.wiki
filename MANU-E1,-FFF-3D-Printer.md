@@ -379,51 +379,75 @@ The first layer relies on an accurate co-polymerization reaction between the fil
 
 # Step 6. Slicing best practices / Generating Gcode
 
-## First make sure you have the right profile for your material.
+## First, Ensure the Correct Material Profile
 
-This tutorial goes through main points to achieve successful prints quickly and easily. It's best practice to evaluate the 3D model for the following features and enable slicer settings as follows when necessary.
+This tutorial covers essential steps to achieve successful prints efficiently. It's essential to assess the 3D model for specific features and activate slicer settings accordingly.
 
-## Infill
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/9e15f02e63bb47247acbcf5280320e08f45632ba/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_First%20make%20sure%20you%20have%20the%20right%20profile%20for%20your%20material.png)
 
-Infill of object impacts the length of printing time and the strength of material. Higher infill percentage increases part strength, while lower infill percentage decreases printing time. You can adjust infill percentage using the slider. It's crucial to note how infill affects print time.
+## Infill Details
 
-## Part orientation
+The infill of an object impacts both printing duration and material strength. A higher infill percentage boosts part strength but extends printing time, while a lower percentage reduces the time required. The infill percentage can be adjusted using a slider. Understanding how infill affects print duration is crucial.
 
-Printing time is affected by several factors:
-1. Orientation of object. For example, rotating the object can drastically reduce printing time.
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/e86f94a7adeb1e9c205646ff17c4f46e79505f18/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Infill.png)
+
+## Part Orientation Impact
+
+Printing time is influenced by multiple factors:
+
+1. Object orientation: Rotating the object can significantly decrease printing time.
 2. Removing unnecessary support.
 3. Infill percentage.
-Decreasing infill percentage in large parts significantly reduces printing time.
 
-## Support type
+Reducing infill percentage in larger parts notably decreases printing duration.
 
-Supports are created to support parts with large overhangs. There are two types of support:
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/8e7b0f7b686538b70e9d952bf7226c644ed33b47/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Part%20orientation.png)
+
+## Types of Supports
+
+Supports are essential for parts with significant overhangs. Two main types of support are used:
+
 1. Support type: From Build plate only
-Support is created only from the bed to the supported area.
+   - Support created solely from the bed to the supported area.
+
 2. Support type: Normal
-Support is created both from the bed plate and from the part itself to the supported area.
-Supports may leave marks on the part after removal. Minimizing supported areas is ideal. Changing object orientation can sometimes eliminate the need for support. The software allows manual generation and removal of supports.
+   - Support created from both the bed plate and the part itself to the supported area.
+   - Removal may cause marks on the part. Minimize supported areas if possible.
+   - Changing object orientation can sometimes eliminate the need for support.
+   - The software allows manual generation and removal of supports.
 
-## Supports - Sharp corners facing the print bed
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/8e7b0f7b686538b70e9d952bf7226c644ed33b47/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Support%20type.png)
 
-Ensure the part is oriented so there is a stable point to start printing, typically the largest flat surface area of the 3D model. If no flat spots are available, adjusting the model or dropping it inside the plate can create a stable starting point. Starting a print from a sharp corner can cause slicing software recognition issues. Adjusting z offset may resolve this.
+## Orientation for Printing
 
-## Raft
+It's crucial to orient the part to establish a stable starting point, usually the largest flat surface area of the 3D model. If unavailable, modifications in the model or placement inside the plate can create this stability. Avoid starting prints from sharp corners as slicing software recognition might be problematic. Adjusting the z-offset could resolve such issues.
 
-Using a raft on parts aids in easy part removal from the bed. The crucial aspect of the raft is the separation distance from the part. Modifying this distance affects part adherence to the raft.
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/8e7b0f7b686538b70e9d952bf7226c644ed33b47/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Supports%20-%20Sharp%20corners%20facing%20the%20print%20bed.png)
 
-## Thin walls and complex parts
+## Raft Utilization
 
-Inspect thin wall models in the preview to identify potential gaps. Adjusting perimeters amount may resolve gaps between walls.
+Employing a raft assists in the effortless removal of parts from the printing bed. The critical factor in raft usage is the separation distance between the part and the raft. Adjusting this distance directly impacts how firmly the part adheres to the raft.
+
+
+
+## Thin Walls and Complex Parts
+
+When working with thin wall models, use the preview function to check for potential gaps between walls. Often, adjusting the number of perimeters can help fill these gaps.
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/8e7b0f7b686538b70e9d952bf7226c644ed33b47/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Raft.png)
 
 ## Seam-line
 
-Retraction at start and end points creates a seam line. Placing these points strategically on the object can minimize visual impact. Printing one object at a time reduces the number of retractions, resulting in a less visible seam-line.
+Retractions at start and end points generate a seam line. Placing these points strategically on the object can minimize their visual impact. Printing one object at a time reduces the number of retractions, resulting in a less noticeable seam-line.
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/8e7b0f7b686538b70e9d952bf7226c644ed33b47/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Thin%20walls%20and%20complex%20parts.png)
 
 ## Key points
 
-- Save settings changes as a new profile instead of updating default settings.
-- Re-import the original .fff profiles if there are mistakes in settings.
+- Save any setting changes as a new profile rather than updating the default settings.
+- Re-import the original .fff profiles in case there are mistakes in the settings.
+
+![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/8e7b0f7b686538b70e9d952bf7226c644ed33b47/Assets%20-%20Images%20and%20PDF/OHMHE3DP1_Key%20points.png)
 
 # Step 7. Extruder advanced guide
 
