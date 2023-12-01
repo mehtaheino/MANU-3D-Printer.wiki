@@ -49,7 +49,7 @@
 
 ## Insert the filament (display)
 
-1. Activate the extruder motor from the display using shortcut.
+1. Activate the extruder motor from the display using shortcut [1].
 2. Slightly push the filament by hand to assist the motor in grabbing it (you'll feel it being slowly pulled in).
 3. Click the 'Extrude 10mm' button 3-4 times until filament comes out of the nozzle (check inside the machine).
 
@@ -62,8 +62,8 @@ Note: After loading, gently pull the filament string from inside the machine. Av
 ## Insert the filament (Manually)
 
 1. After preheating the nozzle, manually control the filament.
-2. Manually operate the toolhead (arm) to insert or remove the filament by turning the lever.
-3. This releases the filament, enabling manual push or pull.
+2. Manually operate the toolhead (arm) to insert or remove the filament by turning the lever [1].
+3. This releases the filament, enabling manual push or pull [2].
 
 ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00015.png)
 
@@ -76,8 +76,8 @@ Note: After loading, gently pull the filament string from inside the machine. Av
 
 ## Inspecting first layer and proper starting
 
-1. Check if the printer cleans the nozzle in the corner of the plate before starting.
-2. The first layer should resemble the image shown on the right.
+1. Check if the printer cleans the nozzle in the corner of the plate before starting [1].
+2. The first layer should resemble the image shown on the right [2].
 3. If there's no material extruding, double-check the filament loading process.
 4. If problems persist, contact support@mehtaheino.com for assistance.
 
