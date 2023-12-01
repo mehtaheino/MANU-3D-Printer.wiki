@@ -1,6 +1,6 @@
 # Info
 
-## Requirements:
+## 1. Requirements:
 
 1. Filament spool with a 1.75mm diameter (PLA filament included with the printer)
 2. Build plate suitable for the material (Acrylic build plate provided with the printer)
@@ -10,7 +10,7 @@
 4. Correct material profile for the slicing software (.fff file for Simplify3D; .fff contains settings for the printers & printing materials)
 5. Wi-Fi setup ready to send or upload gcode files to the 3D printer
 
-## Inserting the build plate
+## 2. Inserting the build plate
 
 * The Manu Easy 3D Printer features a self-calibrating build platform.
 * Prints are conducted on plastic plates.
@@ -22,14 +22,14 @@
 
 ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00021.png)
 
-## Prepare filament spool
+## 3. Prepare filament spool
 
 - Inspect the filament wire end. If deformed, trim the deformed part at the end for smoother loading (sidecutters are included).
 - Although it's highly recommended to clean the nozzle end before loading, ensure it smoothly moves through the Teflon tube without excessive force during insertion.
 
 ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00023.png)
 
-## Loading the spool
+## 4. Loading the spool
 
 - Ensure the filament spool is correctly seated, following the indicated image.
 - Check for any tangling or twisting and ensure the spool unwinds toward the back for proper functionality.
@@ -40,14 +40,14 @@
 
 ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00020.png)
 
-## Preheat the machine
+## 5. Preheat the machine
 
 - Preheat the nozzle before inserting filament. Use shortcut [1] on the printer display to heat the nozzle to 200 degrees.
 - Remember, avoid touching the hot nozzle!
 
 ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00014.png)
 
-## Insert the filament (display)
+## 6. Insert the filament (display)
 
 1. Activate the extruder motor from the display using shortcut [1].
 2. Slightly push the filament by hand to assist the motor in grabbing it (you'll feel it being slowly pulled in).
@@ -59,7 +59,7 @@ Note: After loading, gently pull the filament string from inside the machine. Av
 
 ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00013.png)
 
-## Insert the filament (Manually)
+## 7. Insert the filament (Manually)
 
 1. After preheating the nozzle, manually control the filament.
 2. Manually operate the toolhead (arm) to insert or remove the filament by turning the lever [1].
@@ -67,14 +67,14 @@ Note: After loading, gently pull the filament string from inside the machine. Av
 
 ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00015.png)
 
-## Starting the first print
+## 8. Starting the first print
 
 1. Click "upload and start" to initiate your first print. Navigate to the print file and send it.
 2. Alternatively, access preloaded sample prints available on the printer through the web user interface. Go to the jobs tab and find the ready samples folder.
 
 ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00019.png)
 
-## Inspecting first layer and proper starting
+## 9. Inspecting first layer and proper starting
 
 1. Check if the printer cleans the nozzle in the corner of the plate before starting [1].
 2. The first layer should resemble the image shown on the right [2].
@@ -83,7 +83,7 @@ Note: After loading, gently pull the filament string from inside the machine. Av
 
 ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00018.png)
 
-## Removing the part
+## 10. Removing the part
 
 - Avoid excessive bending of the plate.
 - Exercise caution to prevent any injuries during removal.
