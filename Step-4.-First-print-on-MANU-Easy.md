@@ -12,13 +12,10 @@
 
 ## Inserting the build plate
 
-• The Manu Easy 3D Printer features a self-calibrating build platform.
-• Prints are conducted on plastic plates.
-• Use the correct plate compatible with the filament.
-• For PLA prints, utilize the Acrylic build plate provided with the printer.
-• Never start a print without inserting the build plate to avoid machine crashes.
-• Ensure the plate is clean and free from any protective film or residual prints.
-• The supplied plates are ready to use out of the box.
-
-* sd
-* 
+* The Manu Easy 3D Printer features a self-calibrating build platform.
+* Prints are conducted on plastic plates.
+* Use the correct plate compatible with the filament.
+* For PLA prints, utilize the Acrylic build plate provided with the printer.
+* Never start a print without inserting the build plate to avoid machine crashes.
+* Ensure the plate is clean and free from any protective film or residual prints.
+* The supplied plates are ready to use out of the box.
