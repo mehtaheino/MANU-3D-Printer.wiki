@@ -10,7 +10,7 @@
 - Correct material profile for the slicing software (.fff file for Simplify3D; .fff contains settings for the printers & printing materials)
 - Wi-Fi setup ready to send or upload gcode files to the 3D printer
 
-1. ## Inserting the build plate
+## Inserting the build plate
 
     - The Manu Easy 3D Printer features a self-calibrating build platform.
     - Prints are conducted on plastic plates.
