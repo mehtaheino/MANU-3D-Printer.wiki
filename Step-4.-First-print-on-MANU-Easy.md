@@ -20,3 +20,5 @@
 • Ensure the plate is clean and free from any protective film or residual prints.
 • The supplied plates are ready to use out of the box.
 
+* sd
+* 
