@@ -2,11 +2,13 @@
 
 ## Requirements:
 
-Filament spool with a 1.75mm diameter (PLA filament included with the printer)
-Build plate suitable for the material (Acrylic build plate provided with the printer) 2.1. Different materials require specific build plates. 2.2. Acrylic build plate suitable for PLA (most common printing material).
-Slicing software capable of generating gcode files from STL 3D models (Simplify3D – Recommended)
-Correct material profile for the slicing software (.fff file for Simplify3D; .fff contains settings for the printers & printing materials)
-Wi-Fi setup ready to send or upload gcode files to the 3D printer
+- Filament spool with a 1.75mm diameter (PLA filament included with the printer)
+- Build plate suitable for the material (Acrylic build plate provided with the printer)
+    - Different materials require specific build plates.
+    - Acrylic build plate suitable for PLA (most common printing material).
+- Slicing software capable of generating gcode files from STL 3D models (Simplify3D – Recommended)
+- Correct material profile for the slicing software (.fff file for Simplify3D; .fff contains settings for the printers & printing materials)
+- Wi-Fi setup ready to send or upload gcode files to the 3D printer
 
 1. ## Inserting the build plate
 
