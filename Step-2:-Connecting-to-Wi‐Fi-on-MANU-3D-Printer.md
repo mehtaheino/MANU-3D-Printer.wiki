@@ -6,8 +6,6 @@ The MANU Easy 3D Printer 1.0 comes pre-assembled and factory calibrated with the
 
 The printer communicates within the Local Area Network (LAN), ensuring a safe connection with no access to the wide area network (internet). It operates with .gcode files created using slicing software like Simplify3D, sent to the printer via Wi-Fi.
 
-![Picture 1](Link_to_Picture_1)
-
 For this tutorial, you'll use the printer display and a computer connected to Wi-Fi.
 
 ## Connecting the Printer to Wi-Fi
@@ -15,7 +13,7 @@ For this tutorial, you'll use the printer display and a computer connected to Wi
 1. Connect the printer to Wi-Fi by pressing the Console button on the display.
 2. Check your Wi-Fi name (SSID) and password. The On-Screen-Keyboard is available in the display's right top corner (button 2). Click Shift to display more characters.
 
-![Picture 2](Link_to_Picture_2)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/2922dd506f1eb289416ea22b996e33eb50eecc52/Assets%20-%20Images%20and%20PDF/MHE3D_00044.jpg)
 
 ## Configuring the Wi-Fi
 
@@ -24,25 +22,25 @@ For this tutorial, you'll use the printer display and a computer connected to Wi
 5. Type and send `M552 S1`, then press ↵. Wait while the printer connects to the network. The IP address will be displayed on the console.
 6. If there was an error in typing the network name, delete saved Wi-Fi networks with `M588 S"*"` and press ↵. Start from the beginning (send when Wi-Fi is idle, `M552 S0`).
 
-![Picture 2](Link_to_Picture_2)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/2922dd506f1eb289416ea22b996e33eb50eecc52/Assets%20-%20Images%20and%20PDF/MHE3D_00043.jpg)
 
 ## Connecting for the First Time
 
 7. Confirm the printer is connected successfully and note the displayed IP address. Ensure the Wi-Fi name is correct, and your computer is on the same network.
 
-![Picture 3,4](Link_to_Picture_3_4)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/2922dd506f1eb289416ea22b996e33eb50eecc52/Assets%20-%20Images%20and%20PDF/MHE3D_00042.jpg)
 
 ## Connecting for the First Time (Continued)
 
 8. The printer initially comes with Wi-Fi disabled (Wifi OFF) and no known networks. Check the IP address on the screen and connect to the same Wi-Fi. Go to the System tab.
 
-![Picture 5](Link_to_Picture_5)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/2922dd506f1eb289416ea22b996e33eb50eecc52/Assets%20-%20Images%20and%20PDF/MHE3D_00041.jpg)
 
 ## Open `Config.g`
 
 9. Browse and click on the file named `Config.g`
 
-![Picture 6](Link_to_Picture_6)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/2922dd506f1eb289416ea22b996e33eb50eecc52/Assets%20-%20Images%20and%20PDF/MHE3D_00035.png)
 
 ## Find the Row `M552`
 
@@ -51,7 +49,7 @@ For this tutorial, you'll use the printer display and a computer connected to Wi
    - `M552 S1` to enable Wi-Fi by default (Recommended).
    - `M552 S0` to disable Wi-Fi by default.
 
-![Picture 7](Link_to_Picture_7)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/2922dd506f1eb289416ea22b996e33eb50eecc52/Assets%20-%20Images%20and%20PDF/MHE3D_00034.png)
 
 ## Wi-Fi Troubleshooting
 
