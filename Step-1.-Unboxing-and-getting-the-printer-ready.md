@@ -6,7 +6,7 @@
 4. Remove the accessories from the top of the box.
 5. Lift the printer out of the box.
 
-![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00001.png)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4fabafe102fdfdc4eb0905334e9169f570efd7f5/Assets%20-%20Images%20and%20PDF/MHE3D_00002.png)
 
 ***
 
