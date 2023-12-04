@@ -6,8 +6,7 @@
 4. Remove the accessories from the top of the box.
 5. Lift the printer out of the box.
 
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00005.jpg)
-
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00001.png)
 
 ***
 
@@ -35,10 +34,7 @@ Inside the box, you'll find a set of handy accessories to enhance your 3D printi
 
 These accessories are designed to make your 3D printing setup seamless and efficient.
 
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00009.jpg)
-
-![](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00008.jpg)
-
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4f92d114a940fa219a7245b20dc7ab61f4d8874a/Assets%20-%20Images%20and%20PDF/MHE3D_00001.png)
 
 ***
 ## Unveiling Your 3D Printer: A Step-by-Step Guide
@@ -51,38 +47,38 @@ These accessories are designed to make your 3D printing setup seamless and effic
 2. **Lift Out the Top Cover Foam:**
    Carefully remove the top cover foam to reveal the contents inside.
 
-   ![Top Cover Foam](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00001.jpg)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4fabafe102fdfdc4eb0905334e9169f570efd7f5/Assets%20-%20Images%20and%20PDF/MHE3D_00040.jpg)
 
 ### Removing the Printer
 
 - The printer frame has cutouts and carry handle holes for easy removal.
 - Two people are recommended for lifting, as the printer weighs approximately 30kg.
 
-   ![Printer Removal](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00003.jpg)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4fabafe102fdfdc4eb0905334e9169f570efd7f5/Assets%20-%20Images%20and%20PDF/MHE3D_00041.jpg)
 
 ### Installing Top Cover and Bowden Tube
 
 - Place the top cover on the printer for temperature stabilization.
 - Install the bowden tube into the quick connector on the side and extruder arm inside the printer.
 
-   ![Top Cover and Bowden Tube](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00006.jpg)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4fabafe102fdfdc4eb0905334e9169f570efd7f5/Assets%20-%20Images%20and%20PDF/MHE3D_00036.jpg)
 
 ### Installing Filament Spool
 
 - Thread the spool holder into the designated hole.
 - Place the filament spool on the holder, ensuring smooth unwinding without twisting.
 
-   ![Filament Spool Installation](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00002.jpg)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4fabafe102fdfdc4eb0905334e9169f570efd7f5/Assets%20-%20Images%20and%20PDF/MHE3D_00037.jpg)
 
 ### Connecting Power
 
 - Connect the power plug to the receptacle, facing the flat side toward the back.
 - Press the power switch to turn on the machine.
 
-   ![Power Connection](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00007.jpg)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4fabafe102fdfdc4eb0905334e9169f570efd7f5/Assets%20-%20Images%20and%20PDF/MHE3D_00038.jpg)
 
 ### What's Next?
 
 - With the printer powered up, use the touchscreen for Wi-Fi setup and filament loading.
 
-   ![Next Steps](https://github.com/mehtaheino/MANU-3DPrinter-Documentation/blob/30e5df4b5916f2330b94673c30d4beb515a284a7/Assets%20-%20Images%20and%20PDF/MHIME3D_00004.jpg)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4fabafe102fdfdc4eb0905334e9169f570efd7f5/Assets%20-%20Images%20and%20PDF/MHE3D_00039.jpg)
