@@ -1,4 +1,4 @@
-# Step 2: Connecting to Wi-Fi on MANU Easy 3D Printer 1.0
+# Step 2. Connecting to Wi-Fi on MANU Easy 3D Printer 1.0
 
 The MANU Easy 3D Printer 1.0 comes pre-assembled and factory calibrated with the Duet 2 Wifi Electronics board. To connect to Wi-Fi, follow these steps:
 
