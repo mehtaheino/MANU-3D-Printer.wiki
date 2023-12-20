@@ -12,15 +12,14 @@ Please feel free to reach out if you require assistance with our products or ser
 
 ## Assistance Options:
 
-* Helpdesk - Customer Support: [Email address]
-* Printer Documentation: https://github.com/mikaellofgren/PrinterSetup
+* Printer Documentation: https://github.com/mehtaheino/MANU-3D-Printer/wiki
 * Discussion (Q&A) on GitHub: https://github.com/orgs/mehtaheino/discussions
 
 ## Chocolate Printer Documentation
 
 Please refer to the following links for documentation specific to the Chocolate Printer:
 
-* Printer Documentation: https://github.com/mikaellofgren/PrinterSetup
+* Printer Documentation: https://github.com/mehtaheino/Chocolate-3D-Printer/wiki
 * Discussion (Q&A) on GitHub: https://github.com/orgs/mehtaheino/discussions
 
 ## Table of Contents
