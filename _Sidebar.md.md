@@ -8,3 +8,6 @@
 * [Step 6. Slicing best practices Generating Gcode](https://github.com/mehtaheino/MANU-3D-Printer/wiki/Step-6.-Slicing-best-practices---Generating-Gcode)
 * [Step 7. Extruder advanced guide](https://github.com/mehtaheino/MANU-3D-Printer/wiki/Step-7.-Extruder-advanced-guide)
 * [Discussion (Q&A) on GitHub](https://github.com/orgs/mehtaheino/discussions)
+
+## MANU Food 3D Printer, Piston Extrusion-Based Chocolate 3D Printer
+For chocolate Printer: https://github.com/mehtaheino/Chocolate-3D-Printer/wiki
