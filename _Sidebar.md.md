@@ -1,3 +1,6 @@
+## Home
+https://github.com/mehtaheino/MANU-3D-Printer/wiki
+
 ## MANU 3D Printer, an extrusion-based FFF printer
 
 * [Step 1. Unboxing and getting the printer ready](https://github.com/mehtaheino/MANU-3D-Printer/wiki/Step-1.-Unboxing-and-getting-the-printer-ready)
