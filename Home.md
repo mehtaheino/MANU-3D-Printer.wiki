@@ -2,6 +2,8 @@
 
 This page provides comprehensive documentation for the MANU 3D Printer, an extrusion-based FFF printer. The printer was manufactured between 2020 and 2021.
 
+![MANU 3D Printer](https://github.com/mehtaheino/MANU-3D-Printer/blob/c2907eac7eefca56f642818c56acc44d07c5e45f/Assets%20-%20Images%20and%20PDF/Mehta%20Heino%20-%20Company%20Intro%20v1%202023-06-23%20-%20frame%20at%202m7s.jpg)
+
 ## Technical Support
 
 While our operations have been discontinued, we remain committed to providing our valued customers with technical support. 
