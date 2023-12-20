@@ -1,0 +1,9 @@
+<!-- toc -->
+
+** Step 1. Unboxing and getting the printer ready
+** Step 2. Connecting to Wi‐Fi on MANU 3D Printer
+** Step 3: Simplify3D Setup for MANU 3D Printer 1.0
+** Step 4. First print on MANU Easy
+** Step 5. Material selection guide
+** Step 6. Slicing best practices Generating Gcode
+** Step 7. Extruder advanced guide
