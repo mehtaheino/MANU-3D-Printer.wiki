@@ -39,7 +39,7 @@ These accessories are designed to make your 3D printing setup seamless and effic
 ***
 ## Unveiling Your 3D Printer: A Step-by-Step Guide
 
-### Opening the Box
+### Opening the first layer of the box
 
 1. **Collect the Accessories:**
    Gather all the included accessories listed in the manual.
@@ -49,7 +49,7 @@ These accessories are designed to make your 3D printing setup seamless and effic
 
 ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/4fabafe102fdfdc4eb0905334e9169f570efd7f5/Assets%20-%20Images%20and%20PDF/MHE3D_00040.jpg)
 
-### Removing the Printer
+### Lift Out the Printer
 
 - The printer frame has cutouts and carry handle holes for easy removal.
 - Two people are recommended for lifting, as the printer weighs approximately 30kg.
