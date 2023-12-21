@@ -6,28 +6,26 @@ Follow these steps to set up Simplify3D for your MANU Easy 3D Printer 1.0:
    - Log in and download the latest Simplify3D software version [here](Link_to_Simplify3D).
    - Install the Simplify3D software.
    - Open the installed software.
-
-   ![Pictures 8 and 9](Link_to_Pictures_8_9)
-
+  
 ## 2. **Download Material Printing Profiles (.fff files):**
    - Download the latest version of profiles from [here](https://wiki.mehtaheino.com/manu-easy-1-0).
    - Choose the profile for the material you plan to print.
 
-   ![Picture 10](Link_to_Picture_10)
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/28e2dd5c7d918a3dcaf00e675ec538c9d17ebc4e/Assets%20-%20Images%20and%20PDF/MHE3D_00032.png)
 
 ## 3. **Import Material Slicing Profile (FFF):**
    - Click on "Import FFF profile."
    - Choose the downloaded profile and import it.
    - Ensure you use the correct slicing profile to avoid potential printer issues.
 
-   ![Picture 11](Link_to_Picture_11)
+   ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/28e2dd5c7d918a3dcaf00e675ec538c9d17ebc4e/Assets%20-%20Images%20and%20PDF/MHE3D_00028.png)
 
 ## 4. **Import Your STL File:**
    - Press the Import button to import your STL file.
    - Locate your file and open it.
    - The model will appear on the main page of Simplify3D.
 
-   ![Picture 12](Link_to_Picture_12)
+    ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/28e2dd5c7d918a3dcaf00e675ec538c9d17ebc4e/Assets%20-%20Images%20and%20PDF/MHE3D_00029.png)
 
 ## 5. **Choose the Profile:**
    - Edit process 1.
@@ -37,7 +35,7 @@ Follow these steps to set up Simplify3D for your MANU Easy 3D Printer 1.0:
    - If you make changes, like disabling/enabling supports, click "Update Profile" to save them.
    - Ensure you have the correct profile to avoid print or printer damage.
 
-   ![Picture 13](Link_to_Picture_13)
+   ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/28e2dd5c7d918a3dcaf00e675ec538c9d17ebc4e/Assets%20-%20Images%20and%20PDF/MHE3D_00030.png)
 
 ## 6. **Profile Settings:**
    - Enable support for overhangs exceeding 50 degrees.
@@ -45,7 +43,7 @@ Follow these steps to set up Simplify3D for your MANU Easy 3D Printer 1.0:
    - Press OK to continue.
    - For more customization, click "Show Advanced," allowing modifications such as Support type and Perimeters (walls) count.
 
-   ![Pictures 14, 15, and 16](Link_to_Pictures_14_15_16)
+   ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/28e2dd5c7d918a3dcaf00e675ec538c9d17ebc4e/Assets%20-%20Images%20and%20PDF/MHE3D_00026.png)
 
 ## 7. **Save G-Code:**
    - Check your model on preview.
@@ -54,7 +52,7 @@ Follow these steps to set up Simplify3D for your MANU Easy 3D Printer 1.0:
    - Save the created G-code.
    - Later, send the G-code file to the printer.
 
-   ![Picture 17](Link_to_Picture_17)
+   ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/28e2dd5c7d918a3dcaf00e675ec538c9d17ebc4e/Assets%20-%20Images%20and%20PDF/MHE3D_00024.png)
 
 ## 8. **Understanding 3D Printing Process:**
    - **Create 3D Model:**
@@ -70,7 +68,7 @@ Follow these steps to set up Simplify3D for your MANU Easy 3D Printer 1.0:
    - **3D Model Ready to Use:**
      - After printing, remove the part from the machine. Post-processing may be required depending on geometry, especially for supports.
 
-   ![Picture 18](Link_to_Picture_18)
+   ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/28e2dd5c7d918a3dcaf00e675ec538c9d17ebc4e/Assets%20-%20Images%20and%20PDF/MHE3D_00022.png)
 
 ## 9. **About the Slicing Process:**
    - Additive manufacturing, or 3D printing, allows the creation of three-dimensional objects from digital data.
