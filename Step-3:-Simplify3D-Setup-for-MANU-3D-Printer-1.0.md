@@ -68,8 +68,6 @@ Follow these steps to set up Simplify3D for your MANU Easy 3D Printer 1.0:
    - **3D Model Ready to Use:**
      - After printing, remove the part from the machine. Post-processing may be required depending on geometry, especially for supports.
 
-   ![](https://github.com/mehtaheino/MANU-3D-Printer/blob/28e2dd5c7d918a3dcaf00e675ec538c9d17ebc4e/Assets%20-%20Images%20and%20PDF/MHE3D_00022.png)
-
 ## 9. **About the Slicing Process:**
    - Additive manufacturing, or 3D printing, allows the creation of three-dimensional objects from digital data.
    - The process involves laying down successive 2D layers of materials until the object is formed.
@@ -80,3 +78,4 @@ Follow these steps to set up Simplify3D for your MANU Easy 3D Printer 1.0:
    - Check export file properties, ensuring recommended values for high-quality parts (0.05mm deviation and 3 degrees or less).
    - Alternatively, download ready STL files from free websites like thingiverse.com, grabcad.com, or myminifactory.com.
 
+![](https://github.com/mehtaheino/MANU-3D-Printer/blob/28e2dd5c7d918a3dcaf00e675ec538c9d17ebc4e/Assets%20-%20Images%20and%20PDF/MHE3D_00022.png)
